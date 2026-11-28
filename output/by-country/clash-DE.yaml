@@ -26,79 +26,6 @@ proxies:
     path: /Telegram=@AmyraxVPN
     headers:
       Host: 94.130.237.57
-- name: 🇩🇪 德国 (Germany) 03
-  server: 191.217.215.228
-  port: 2053
-  udp: true
-  type: vless
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 191.217.215.228
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 04
-  server: 91.107.185.86
-  port: 16893
-  udp: true
-  type: vless
-  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
-  tls: true
-  reality-opts:
-    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
-    short-id: 849711f2b99d1176
-  servername: play.google.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 05
-  server: 89.167.2.185
-  port: 993
-  udp: true
-  type: vless
-  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
-  tls: true
-  servername: ifi1.modemjibi.com.
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇩🇪 德国 (Germany) 06
-  server: 72.56.238.135
-  port: 443
-  udp: true
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  servername: ferncrest.gerqix.online
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/de1/stream
-    headers:
-      Host: bookend.filnex.baby
-- name: 🇩🇪 德国 (Germany) 07 R46
-  server: 104.27.97.42
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
-  tls: true
-  servername: free.sahanwickramasinghe.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.sahanwickramasinghe.com
-- name: 🇩🇪 德国 (Germany) 08
-  server: 47.254.128.109
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -106,12 +33,6 @@ proxy-groups:
   - AUTO
   - 🇩🇪 德国 (Germany) 01 ⚠R
   - 🇩🇪 德国 (Germany) 02
-  - 🇩🇪 德国 (Germany) 03
-  - 🇩🇪 德国 (Germany) 04
-  - 🇩🇪 德国 (Germany) 05
-  - 🇩🇪 德国 (Germany) 06
-  - 🇩🇪 德国 (Germany) 07 R46
-  - 🇩🇪 德国 (Germany) 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -119,11 +40,5 @@ proxy-groups:
   proxies:
   - 🇩🇪 德国 (Germany) 01 ⚠R
   - 🇩🇪 德国 (Germany) 02
-  - 🇩🇪 德国 (Germany) 03
-  - 🇩🇪 德国 (Germany) 04
-  - 🇩🇪 德国 (Germany) 05
-  - 🇩🇪 德国 (Germany) 06
-  - 🇩🇪 德国 (Germany) 07 R46
-  - 🇩🇪 德国 (Germany) 08
 rules:
 - MATCH,PROXIES
