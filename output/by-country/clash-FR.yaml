@@ -19,7 +19,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 03 R41
-  server: 46.105.222.157
+  server: 46.105.222.155
   port: 1270
   udp: true
   type: vmess
@@ -30,7 +30,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 04 R41
-  server: 162.19.82.57
+  server: 46.105.222.153
   port: 1270
   udp: true
   type: vmess
@@ -52,7 +52,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 06 R41
-  server: 46.105.222.155
+  server: 79.137.99.183
   port: 1270
   udp: true
   type: vmess
@@ -63,17 +63,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 07 R41
-  server: 46.105.222.153
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 08 R41
   server: 46.105.222.156
   port: 1270
   udp: true
@@ -84,32 +73,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 09
-  server: 188.114.99.137
-  port: 80
+- name: 🇫🇷 法国 (France) 08 R41
+  server: 46.105.222.157
+  port: 1270
   udp: true
-  type: vless
-  uuid: c762af05-2e92-4133-bc30-8cf45dd40a28
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: suh.cryptofront.uk
-- name: 🇫🇷 法国 (France) 10 R41
-  server: 108.158.198.2
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: dkfsoyk9ju2as.cloudfront.net
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dkfsoyk9ju2as.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -123,8 +97,6 @@ proxy-groups:
   - 🇫🇷 法国 (France) 06 R41
   - 🇫🇷 法国 (France) 07 R41
   - 🇫🇷 法国 (France) 08 R41
-  - 🇫🇷 法国 (France) 09
-  - 🇫🇷 法国 (France) 10 R41
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -138,7 +110,5 @@ proxy-groups:
   - 🇫🇷 法国 (France) 06 R41
   - 🇫🇷 法国 (France) 07 R41
   - 🇫🇷 法国 (France) 08 R41
-  - 🇫🇷 法国 (France) 09
-  - 🇫🇷 法国 (France) 10 R41
 rules:
 - MATCH,PROXIES
