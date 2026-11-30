@@ -4,13 +4,13 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇬 新加坡 (Singapore) 01 R47
-  server: 149.88.106.73
-  port: 19999
+- name: 🇸🇬 新加坡 (Singapore) 01 R52
+  server: 68.183.227.236
+  port: 8080
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 02 R52
   server: 68.183.235.122
   port: 8080
@@ -18,13 +18,13 @@ proxies:
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 03 R52
-  server: 68.183.227.236
-  port: 8080
+- name: 🇸🇬 新加坡 (Singapore) 03 R47
+  server: 149.88.106.74
+  port: 19999
   udp: true
   type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬 新加坡 (Singapore) 04 R52
   server: 68.183.227.4
   port: 8080
@@ -32,14 +32,36 @@ proxies:
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 05 R56
+- name: 🇸🇬 新加坡 (Singapore) 05 R52
+  server: 68.183.235.240
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 06 R56
   server: 128.1.186.73
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 06
+- name: 🇸🇬 新加坡 (Singapore) 07
+  server: 84.22.150.39
+  port: 7443
+  udp: true
+  type: vless
+  uuid: 9d5cbb90-876b-448d-9874-27ab35bae6e7
+  tls: true
+  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 08
   server: 8.222.172.146
   port: 54327
   udp: true
@@ -50,14 +72,7 @@ proxies:
   network: ws
   ws-opts:
     path: /pages
-- name: 🇸🇬 新加坡 (Singapore) 07 R52
-  server: 68.183.235.240
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 08 R56
+- name: 🇸🇬 新加坡 (Singapore) 09 R56
   server: 139.162.27.96
   port: 2096
   udp: true
@@ -72,7 +87,7 @@ proxies:
     path: /free-server.techsonic.dev
     headers:
       Host: free-server.techsonic.dev
-- name: 🇸🇬 新加坡 (Singapore) 09
+- name: 🇸🇬 新加坡 (Singapore) 10
   server: sg-vm.5577472.xyz
   port: 443
   udp: true
@@ -88,50 +103,35 @@ proxies:
     path: /vmess-argo
     headers:
       Host: sg-vm.5577472.xyz
-- name: 🇸🇬 新加坡 (Singapore) 10
-  server: 141.193.213.20
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 4d8d9640-7cc7-4c55-ba54-6ce0d1709541
-  tls: true
-  servername: matrix.learnpodedu.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.learnpodedu.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇸🇬 新加坡 (Singapore) 01 R47
+  - 🇸🇬 新加坡 (Singapore) 01 R52
   - 🇸🇬 新加坡 (Singapore) 02 R52
-  - 🇸🇬 新加坡 (Singapore) 03 R52
+  - 🇸🇬 新加坡 (Singapore) 03 R47
   - 🇸🇬 新加坡 (Singapore) 04 R52
-  - 🇸🇬 新加坡 (Singapore) 05 R56
-  - 🇸🇬 新加坡 (Singapore) 06
-  - 🇸🇬 新加坡 (Singapore) 07 R52
-  - 🇸🇬 新加坡 (Singapore) 08 R56
-  - 🇸🇬 新加坡 (Singapore) 09
+  - 🇸🇬 新加坡 (Singapore) 05 R52
+  - 🇸🇬 新加坡 (Singapore) 06 R56
+  - 🇸🇬 新加坡 (Singapore) 07
+  - 🇸🇬 新加坡 (Singapore) 08
+  - 🇸🇬 新加坡 (Singapore) 09 R56
   - 🇸🇬 新加坡 (Singapore) 10
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇬 新加坡 (Singapore) 01 R47
+  - 🇸🇬 新加坡 (Singapore) 01 R52
   - 🇸🇬 新加坡 (Singapore) 02 R52
-  - 🇸🇬 新加坡 (Singapore) 03 R52
+  - 🇸🇬 新加坡 (Singapore) 03 R47
   - 🇸🇬 新加坡 (Singapore) 04 R52
-  - 🇸🇬 新加坡 (Singapore) 05 R56
-  - 🇸🇬 新加坡 (Singapore) 06
-  - 🇸🇬 新加坡 (Singapore) 07 R52
-  - 🇸🇬 新加坡 (Singapore) 08 R56
-  - 🇸🇬 新加坡 (Singapore) 09
+  - 🇸🇬 新加坡 (Singapore) 05 R52
+  - 🇸🇬 新加坡 (Singapore) 06 R56
+  - 🇸🇬 新加坡 (Singapore) 07
+  - 🇸🇬 新加坡 (Singapore) 08
+  - 🇸🇬 新加坡 (Singapore) 09 R56
   - 🇸🇬 新加坡 (Singapore) 10
 rules:
 - MATCH,PROXIES
