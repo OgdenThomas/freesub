@@ -4,37 +4,64 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇧 英国 (United Kingdom) 01 R63
+- name: 🇬🇧 英国 (United Kingdom) 01 R51
+  server: 104.18.116.161
+  port: 443
+  udp: true
+  type: vless
+  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
+  tls: true
+  servername: weikeduo.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.GB.CMLiussss.net
+    headers:
+      Host: weikeduo.dpdns.org
+- name: 🇬🇧 英国 (United Kingdom) 02
+  server: 57.129.131.200
+  port: 4443
+  udp: true
+  type: vless
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+- name: 🇬🇧 英国 (United Kingdom) 03 R63
   server: 66.163.117.245
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: n87cM0Lv7Y3T
-- name: 🇬🇧 英国 (United Kingdom) 02
-  server: 213.176.92.168
-  port: 14430
+- name: 🇬🇧 英国 (United Kingdom) 04
+  server: 193.188.21.253
+  port: 10444
   udp: true
   type: vless
-  uuid: ba52cc43-700d-4040-9444-29214c98e6e0
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 213.176.92.168
+  uuid: 57f7772d-f5d6-4d8f-992d-5fa5e0d6da55
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
+    short-id: 8debcf36f1cc69ff
+  servername: video.yandex.ru
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇬🇧 英国 (United Kingdom) 01 R63
+  - 🇬🇧 英国 (United Kingdom) 01 R51
   - 🇬🇧 英国 (United Kingdom) 02
+  - 🇬🇧 英国 (United Kingdom) 03 R63
+  - 🇬🇧 英国 (United Kingdom) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇧 英国 (United Kingdom) 01 R63
+  - 🇬🇧 英国 (United Kingdom) 01 R51
   - 🇬🇧 英国 (United Kingdom) 02
+  - 🇬🇧 英国 (United Kingdom) 03 R63
+  - 🇬🇧 英国 (United Kingdom) 04
 rules:
 - MATCH,PROXIES

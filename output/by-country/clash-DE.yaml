@@ -4,39 +4,118 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 德国 (Germany) 01 ⚠R
-  server: 91.107.169.224
-  port: 80
+- name: 🇩🇪 德国 (Germany) 01
+  server: 172.66.44.124
+  port: 8443
   udp: true
-  type: vmess
-  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
-  alterId: 0
-  cipher: auto
-  network: httpupgrade
-- name: 🇩🇪 德国 (Germany) 02 ⚠R
-  server: 216.106.187.170
+  type: vless
+  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
+  tls: true
+  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: randomized
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+- name: 🇩🇪 德国 (Germany) 02
+  server: 104.27.109.16
   port: 443
   udp: true
   type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: 67ab86b7-69fb-41bf-8967-290cbd08f0ac
   tls: true
-  servername: kuruish.org
+  servername: jLDmwA9CfRug7b03Cr1vs.paGes.DEV
   skip-cert-verify: false
   client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl/43gYvFJEPmUtPFSZ?ed=2560
+    headers:
+      Host: jldmwa9cfrug7b03cr1vs.pages.dev
 - name: 🇩🇪 德国 (Germany) 03
-  server: 177.3.221.248
+  server: 178.105.180.142
+  port: 4443
+  udp: true
+  type: vmess
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  alterId: 0
+  cipher: auto
+- name: 🇩🇪 德国 (Germany) 04
+  server: 191.44.118.152
   port: 443
   udp: true
   type: vless
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: 8f3c6e2a1b5d4f09
-  servername: tradingview.com
+    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
+    short-id: b07db271aacb7c23
+  servername: node-de.webstealing.cc
+  client-fingerprint: random
+- name: 🇩🇪 德国 (Germany) 05
+  server: 193.148.253.188
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8216b67f-d464-43d9-a8d1-d2a9e0d95c63
+  tls: true
+  reality-opts:
+    public-key: IE35f4CTpVGZp0m_ulemR13lp6K6-Qe2bAxkj7WFzDs
+    short-id: 15854ed0d1f67b5f
+  servername: faa1edg.de13.h1clayd.click
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: bfd166a20fa7
+- name: 🇩🇪 德国 (Germany) 06
+  server: 152.53.182.222
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
+  servername: www.github.com
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 07
+  server: 85.155.226.232
+  port: 32
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: BHxDn8Z67zuaoQsjHqSAMQQs8Dz1CGqJ
+- name: 🇩🇪 德国 (Germany) 08
+  server: 48.103.231.2
+  port: 443
+  udp: true
+  type: vless
+  uuid: a346c521-7a7f-452b-9356-a4893feb5982
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
+  servername: ee1-r.bankai.party
+  client-fingerprint: qq
+- name: 🇩🇪 德国 (Germany) 09
+  server: 45.129.242.56
+  port: 443
+  udp: true
+  type: vless
+  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
+    short-id: abcdef
+  servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 04
+- name: 🇩🇪 德国 (Germany) 10
   server: 91.107.185.86
   port: 16893
   udp: true
@@ -48,26 +127,45 @@ proxies:
     short-id: 849711f2b99d1176
   servername: play.google.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 05
+- name: 🇩🇪 德国 (Germany) 11 ⚠R
+  server: 91.107.169.224
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
+  alterId: 0
+  cipher: auto
+  network: httpupgrade
+- name: 🇩🇪 德国 (Germany) 12 R70
+  server: 216.106.187.170
+  port: 443
+  udp: true
+  type: vless
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  servername: kuruish.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 13 R46
+  server: 57.129.113.16
+  port: 8388
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+- name: 🇩🇪 德国 (Germany) 14
   server: 153.56.229.218
   port: 443
   udp: true
   type: vless
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  uuid: ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b
   tls: true
   reality-opts:
     public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
     short-id: e572b6579ea525d4
   servername: 71b840t.de7.h1clayd.click
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 06
-  server: 8.209.117.187
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 07
+- name: 🇩🇪 德国 (Germany) 15
   server: hw7.jirjirakirani.com
   port: 993
   udp: true
@@ -76,87 +174,82 @@ proxies:
   tls: true
   servername: hw7.jirjirakirani.com.
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /
     headers:
       Host: hw7.jirjirakirani.com.
-- name: 🇩🇪 德国 (Germany) 08
-  server: 141.101.120.172
-  port: 2053
+- name: 🇩🇪 德国 (Germany) 16
+  server: 191.217.215.228
+  port: 2096
   udp: true
   type: vless
-  uuid: cc05513b-39fb-2d7c-4adb-9235906eedb8
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
   tls: true
-  servername: demsnp.welnax.ir
+  servername: st3b6e5.rumedia-cdn.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /cdn/v3/live
+    headers:
+      Host: st3b6e5.rumedia-cdn.com
+- name: 🇩🇪 德国 (Germany) 17
+  server: 89.167.2.185
+  port: 993
+  udp: true
+  type: vless
+  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
+  tls: true
+  servername: ifi1.modemjibi.com.
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /d0420e4972
-    headers:
-      Host: demsnp.welnax.ir
-- name: 🇩🇪 德国 (Germany) 09
-  server: brookhaven.moltex.click
+    path: /
+- name: 🇩🇪 德国 (Germany) 18
+  server: 135.126.21.107
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  sni: de2-balance.rezproffx.ru
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 19
+  server: 153.56.229.207
   port: 443
   udp: true
   type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
   tls: true
-  servername: brookhaven.moltex.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: glush.wifi.v1
-- name: 🇩🇪 德国 (Germany) 10
-  server: mintleaf.moltex.click
-  port: 443
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: 6976d670818644cc
+  servername: 4935e4t.de25.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 20 R46
+  server: 104.17.70.206
+  port: 8443
   udp: true
   type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
   tls: true
-  servername: mintleaf.moltex.click
+  servername: free.sahanwickramasinghe.com
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: edge
   network: ws
   ws-opts:
-    path: /api/de4/stream
+    path: /
     headers:
-      Host: mintleaf.moltex.click
-- name: 🇩🇪 德国 (Germany) 11
-  server: sandstone.gerqix.online
-  port: 443
-  udp: true
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  servername: sandstone.gerqix.online
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: glush.de6.v1
-- name: 🇩🇪 德国 (Germany) 12
-  server: pebble.gerqix.online
-  port: 443
-  udp: true
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  servername: windlass.gerqix.online
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: glush.de2.v1
+      Host: free.sahanwickramasinghe.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 (Germany) 01 ⚠R
-  - 🇩🇪 德国 (Germany) 02 ⚠R
+  - 🇩🇪 德国 (Germany) 01
+  - 🇩🇪 德国 (Germany) 02
   - 🇩🇪 德国 (Germany) 03
   - 🇩🇪 德国 (Germany) 04
   - 🇩🇪 德国 (Germany) 05
@@ -165,15 +258,23 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 08
   - 🇩🇪 德国 (Germany) 09
   - 🇩🇪 德国 (Germany) 10
-  - 🇩🇪 德国 (Germany) 11
-  - 🇩🇪 德国 (Germany) 12
+  - 🇩🇪 德国 (Germany) 11 ⚠R
+  - 🇩🇪 德国 (Germany) 12 R70
+  - 🇩🇪 德国 (Germany) 13 R46
+  - 🇩🇪 德国 (Germany) 14
+  - 🇩🇪 德国 (Germany) 15
+  - 🇩🇪 德国 (Germany) 16
+  - 🇩🇪 德国 (Germany) 17
+  - 🇩🇪 德国 (Germany) 18
+  - 🇩🇪 德国 (Germany) 19
+  - 🇩🇪 德国 (Germany) 20 R46
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 (Germany) 01 ⚠R
-  - 🇩🇪 德国 (Germany) 02 ⚠R
+  - 🇩🇪 德国 (Germany) 01
+  - 🇩🇪 德国 (Germany) 02
   - 🇩🇪 德国 (Germany) 03
   - 🇩🇪 德国 (Germany) 04
   - 🇩🇪 德国 (Germany) 05
@@ -182,7 +283,15 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 08
   - 🇩🇪 德国 (Germany) 09
   - 🇩🇪 德国 (Germany) 10
-  - 🇩🇪 德国 (Germany) 11
-  - 🇩🇪 德国 (Germany) 12
+  - 🇩🇪 德国 (Germany) 11 ⚠R
+  - 🇩🇪 德国 (Germany) 12 R70
+  - 🇩🇪 德国 (Germany) 13 R46
+  - 🇩🇪 德国 (Germany) 14
+  - 🇩🇪 德国 (Germany) 15
+  - 🇩🇪 德国 (Germany) 16
+  - 🇩🇪 德国 (Germany) 17
+  - 🇩🇪 德国 (Germany) 18
+  - 🇩🇪 德国 (Germany) 19
+  - 🇩🇪 德国 (Germany) 20 R46
 rules:
 - MATCH,PROXIES

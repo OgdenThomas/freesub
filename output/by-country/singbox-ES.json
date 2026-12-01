@@ -1,0 +1,55 @@
+{
+  "log": {
+    "level": "warn"
+  },
+  "outbounds": [
+    {
+      "type": "vless",
+      "tag": "🇪🇸 西班牙 (Spain) 01",
+      "server": "194.87.45.35",
+      "server_port": 443,
+      "uuid": "7937f0f7-a291-4947-82fc-8b2a8e279667",
+      "tls": {
+        "enabled": true,
+        "server_name": "4ad17eg.es17.h1clayd.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ud8BcJMtSIoB7zwrLP_hF2eXyNI5i3rSqt8aX58nPxY",
+          "short_id": "4861a62f39181e33"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "7232d6f110bc"
+      }
+    },
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇪🇸 西班牙 (Spain) 01"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇪🇸 西班牙 (Spain) 01"
+      ],
+      "url": "https://www.gstatic.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

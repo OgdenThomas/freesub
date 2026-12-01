@@ -12,6 +12,30 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 02
+  server: 144.31.179.240
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 87438aed-8cb5-4542-95e3-42b0d7fbb8ef
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
+    short-id: cc981b746a300649
+  servername: www.samsung.com
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 03
+  server: 201.58.187.107
+  port: 8228
+  udp: true
+  type: trojan
+  password: pHLdtRnEC5stYZvt9GqMyMYx215AskPW
+  sni: sw100.marshonet.store
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: trgrpc
+- name: 🇸🇪 瑞典 (Sweden) 04
   server: 138.124.86.230
   port: 48115
   udp: true
@@ -24,6 +48,61 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
+- name: 🇸🇪 瑞典 (Sweden) 05
+  server: 13.49.210.251
+  port: 2083
+  udp: true
+  type: vless
+  uuid: cdd6fdc9-6400-4545-aae1-e6d4d16bbab3
+  tls: true
+  servername: 13.49.210.251
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /x46rfu
+- name: 🇸🇪 瑞典 (Sweden) 06
+  server: 45.151.30.201
+  port: 443
+  udp: true
+  type: vless
+  uuid: bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
+    short-id: 305321c34191f1f3
+  servername: fi2.stich.my
+  client-fingerprint: firefox
+- name: 🇸🇪 瑞典 (Sweden) 07
+  server: my-site-7bmmxp6n.gcorecdn.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: b7feb952-09d2-4b69-a658-9936b05c126c
+  tls: true
+  servername: my-site-7bmmxp6n.gcorecdn.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /mohmd7
+    headers:
+      Host: my-site-7bmmxp6n.gcorecdn.com
+- name: 🇸🇪 瑞典 (Sweden) 08
+  server: ProxyIP.SE.CMLiussss.net
+  port: 443
+  udp: true
+  type: vless
+  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
+  tls: true
+  servername: weikeduo.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: weikeduo.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -31,6 +110,12 @@ proxy-groups:
   - AUTO
   - 🇸🇪 瑞典 (Sweden) 01
   - 🇸🇪 瑞典 (Sweden) 02
+  - 🇸🇪 瑞典 (Sweden) 03
+  - 🇸🇪 瑞典 (Sweden) 04
+  - 🇸🇪 瑞典 (Sweden) 05
+  - 🇸🇪 瑞典 (Sweden) 06
+  - 🇸🇪 瑞典 (Sweden) 07
+  - 🇸🇪 瑞典 (Sweden) 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -38,5 +123,11 @@ proxy-groups:
   proxies:
   - 🇸🇪 瑞典 (Sweden) 01
   - 🇸🇪 瑞典 (Sweden) 02
+  - 🇸🇪 瑞典 (Sweden) 03
+  - 🇸🇪 瑞典 (Sweden) 04
+  - 🇸🇪 瑞典 (Sweden) 05
+  - 🇸🇪 瑞典 (Sweden) 06
+  - 🇸🇪 瑞典 (Sweden) 07
+  - 🇸🇪 瑞典 (Sweden) 08
 rules:
 - MATCH,PROXIES
