@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01
-  server: 176.100.36.37
-  port: 443
-  udp: true
-  type: vless
-  uuid: cc7e05d4-33de-4fc5-862b-391484e5ae28
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: PrRVlkkbXfTg7j4AzXrdVvkrqqKL7K3CLTRc27Jmrws
-    short-id: 95c9f24dd9ad36d3
-  servername: c46805t.ee3.h1clayd.click
-  client-fingerprint: edge
-- name: 🇪🇪 爱沙尼亚 (Estonia) 02
   server: 31.58.212.76
   port: 8443
   udp: true
@@ -36,13 +23,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇪🇪 爱沙尼亚 (Estonia) 01
-  - 🇪🇪 爱沙尼亚 (Estonia) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇪🇪 爱沙尼亚 (Estonia) 01
-  - 🇪🇪 爱沙尼亚 (Estonia) 02
 rules:
 - MATCH,PROXIES

@@ -11,32 +11,17 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
-- name: 🇹🇷 土耳其 (Turkey) 02 R43
-  server: tr1.pedramhost.ir
-  port: 57367
-  udp: true
-  type: vless
-  uuid: f3a4b1fe-3090-4c79-af4c-e6712ab1f83f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DN5-6pEo8XE3S7MzxzNFVCPPRk87KirDt8yUybpdmWE
-    short-id: 9fddc2f52909d4d3
-  servername: play.google.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01
-  - 🇹🇷 土耳其 (Turkey) 02 R43
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01
-  - 🇹🇷 土耳其 (Turkey) 02 R43
 rules:
 - MATCH,PROXIES
