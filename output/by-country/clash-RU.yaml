@@ -5,30 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01
-  server: 145.249.109.248
-  port: 443
-  udp: true
-  type: vless
-  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
-    short-id: 29455a3a790acbd0
-  servername: mcsp.67resserv67.info
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 02
-  server: 136.148.83.71
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: wccfu-ru-79dc.my-fade.cloud
-  skip-cert-verify: false
-  client-fingerprint: qq
-- name: 🇷🇺 俄罗斯 (Russia) 03
-  server: 200.169.179.233
+  server: vps3.nemnogogo.com
   port: 443
   udp: true
   type: vless
@@ -39,7 +16,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
-- name: 🇷🇺 俄罗斯 (Russia) 04
+- name: 🇷🇺 俄罗斯 (Russia) 02
   server: 147.45.175.81
   port: 443
   udp: true
@@ -48,7 +25,7 @@ proxies:
   tls: true
   servername: xssite.webredirect.org
   skip-cert-verify: false
-  client-fingerprint: random
+  client-fingerprint: ios
   network: grpc
   grpc-opts:
     grpc-service-name: grpc-ru
@@ -59,8 +36,6 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01
   - 🇷🇺 俄罗斯 (Russia) 02
-  - 🇷🇺 俄罗斯 (Russia) 03
-  - 🇷🇺 俄罗斯 (Russia) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -68,7 +43,5 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01
   - 🇷🇺 俄罗斯 (Russia) 02
-  - 🇷🇺 俄罗斯 (Russia) 03
-  - 🇷🇺 俄罗斯 (Russia) 04
 rules:
 - MATCH,PROXIES
