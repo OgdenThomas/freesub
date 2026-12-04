@@ -4,51 +4,51 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇬 新加坡 (Singapore) 01 R57
-  server: 172.236.139.236
-  port: 443
-  udp: true
-  type: hysteria2
-  password: a305ac08-d136-11ee-b6db-f23c91cfbbc9
-  sni: 335ff608-tpneo0-tujecz-1qkeg.sg7.hyhuawei.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 02 R51
+- name: 🇸🇬 新加坡 (Singapore) 01 R51
   server: 128.199.172.224
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 03 R51
-  server: 68.183.227.236
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 04 R51
-  server: 68.183.227.45
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 05 R51
+- name: 🇸🇬 新加坡 (Singapore) 02 R51
   server: 68.183.235.240
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 06 R51
+- name: 🇸🇬 新加坡 (Singapore) 03 R51
+  server: 68.183.227.45
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 04 R51
   server: 68.183.235.122
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 07 R51
+- name: 🇸🇬 新加坡 (Singapore) 05 R51
   server: 68.183.227.4
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 06 R57
+  server: 172.236.139.236
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 460749c2-bcef-11ee-89fc-f23c913c8d2b
+  sni: 911c764f-tpneo0-tubliy-1la7v.sg7.hyhuawei.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 07 R54
+  server: 128.1.186.73
   port: 8080
   udp: true
   type: ss
@@ -67,14 +67,7 @@ proxies:
     short-id: aac3e885ab704d81
   servername: www.microsoft.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 09 R54
-  server: 128.1.186.73
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 10
+- name: 🇸🇬 新加坡 (Singapore) 09
   server: support.zoom.us
   port: 80
   udp: true
@@ -85,6 +78,19 @@ proxies:
     path: /
     headers:
       Host: sg2.encryzon.com
+- name: 🇸🇬 新加坡 (Singapore) 10
+  server: 140.245.113.33
+  port: 443
+  udp: true
+  type: vless
+  uuid: f4ca59b2-767d-3425-8dfc-95a96a0e6802
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
+    short-id: c940a3b6d60b8611
+  servername: learn.microsoft.com
+  client-fingerprint: chrome
 - name: 🇸🇬 新加坡 (Singapore) 11
   server: 170.114.52.2
   port: 443
@@ -94,7 +100,7 @@ proxies:
   tls: true
   servername: matrix.phonicsindia.mobi
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /
@@ -116,39 +122,55 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
+- name: 🇸🇬 新加坡 (Singapore) 13
+  server: cloudzy.tvbs747.eu.cc
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
+  tls: true
+  servername: cloudzy.tvbs747.eu.cc
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: cloudzy.tvbs747.eu.cc
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇸🇬 新加坡 (Singapore) 01 R57
+  - 🇸🇬 新加坡 (Singapore) 01 R51
   - 🇸🇬 新加坡 (Singapore) 02 R51
   - 🇸🇬 新加坡 (Singapore) 03 R51
   - 🇸🇬 新加坡 (Singapore) 04 R51
   - 🇸🇬 新加坡 (Singapore) 05 R51
-  - 🇸🇬 新加坡 (Singapore) 06 R51
-  - 🇸🇬 新加坡 (Singapore) 07 R51
+  - 🇸🇬 新加坡 (Singapore) 06 R57
+  - 🇸🇬 新加坡 (Singapore) 07 R54
   - 🇸🇬 新加坡 (Singapore) 08
-  - 🇸🇬 新加坡 (Singapore) 09 R54
+  - 🇸🇬 新加坡 (Singapore) 09
   - 🇸🇬 新加坡 (Singapore) 10
   - 🇸🇬 新加坡 (Singapore) 11
   - 🇸🇬 新加坡 (Singapore) 12
+  - 🇸🇬 新加坡 (Singapore) 13
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇬 新加坡 (Singapore) 01 R57
+  - 🇸🇬 新加坡 (Singapore) 01 R51
   - 🇸🇬 新加坡 (Singapore) 02 R51
   - 🇸🇬 新加坡 (Singapore) 03 R51
   - 🇸🇬 新加坡 (Singapore) 04 R51
   - 🇸🇬 新加坡 (Singapore) 05 R51
-  - 🇸🇬 新加坡 (Singapore) 06 R51
-  - 🇸🇬 新加坡 (Singapore) 07 R51
+  - 🇸🇬 新加坡 (Singapore) 06 R57
+  - 🇸🇬 新加坡 (Singapore) 07 R54
   - 🇸🇬 新加坡 (Singapore) 08
-  - 🇸🇬 新加坡 (Singapore) 09 R54
+  - 🇸🇬 新加坡 (Singapore) 09
   - 🇸🇬 新加坡 (Singapore) 10
   - 🇸🇬 新加坡 (Singapore) 11
   - 🇸🇬 新加坡 (Singapore) 12
+  - 🇸🇬 新加坡 (Singapore) 13
 rules:
 - MATCH,PROXIES
