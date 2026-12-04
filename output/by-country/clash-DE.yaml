@@ -5,42 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01
-  server: 162.159.153.4
-  port: 443
+  server: demsn.welnax.ir
+  port: 9443
   udp: true
   type: vless
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  uuid: 7a46821a-fbd6-36e8-6a92-31b25d114920
+  flow: xtls-rprx-vision
   tls: true
-  servername: rayan-007.maxima.dpdns.org
+  servername: demsn.welnax.ir
   skip-cert-verify: false
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: rayan-007.maxima.dpdns.org
-- name: 🇩🇪 德国 (Germany) 02 ⚠R
-  server: 91.107.169.224
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
-  alterId: 0
-  cipher: auto
-  network: httpupgrade
-- name: 🇩🇪 德国 (Germany) 03
-  server: 13.143.239.224
-  port: 443
-  udp: true
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  tls: true
-  reality-opts:
-    public-key: IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA
-    short-id: d27691e9594ce748
-  servername: b555a3t.de17.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 04
+- name: 🇩🇪 德国 (Germany) 02
   server: 153.56.229.218
   port: 443
   udp: true
@@ -52,64 +27,59 @@ proxies:
     short-id: e572b6579ea525d4
   servername: 71b840t.de7.h1clayd.click
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 05
-  server: fdd919g.de40.h1clayd.shop
-  port: 443
-  udp: true
-  type: vless
-  uuid: 89424034-d8de-4173-98b6-ef0a85b8c98f
-  tls: true
-  reality-opts:
-    public-key: 0_Q2mimWsTx9hOnAYlXSUkiFPP599SLbsjHpLWOHMzE
-    short-id: 9e2a54a22596a95d
-  servername: fdd919g.de40.h1clayd.shop
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ef359a01db50
-- name: 🇩🇪 德国 (Germany) 06
-  server: 153.56.229.207
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
-    short-id: 6976d670818644cc
-  servername: 4935e4t.de25.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 07
-  server: e5.cover20.ir
-  port: 31973
+- name: 🇩🇪 德国 (Germany) 03 R46
+  server: 57.129.113.16
+  port: 8388
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: areVfJNC08Zgoqzs/8TVbqJZdim07cbw0WDj+Fy4ays=
+  password: NcAXc0UZI6yQJE1p8QmOv8
+- name: 🇩🇪 德国 (Germany) 04
+  server: 204.168.184.38
+  port: 8443
+  udp: true
+  type: vless
+  uuid: d321f7ae-eb2d-493e-b8fe-0d72bf37a326
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U
+    short-id: af6bd9c40ec3b19b
+  servername: ads.x5.ru
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 05
+  server: 91.107.162.0
+  port: 993
+  udp: true
+  type: vless
+  uuid: 52406fc7-b008-4985-8de1-4bc43b2b873a
+  tls: true
+  servername: hw7.jirjirakirani.com.
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: hw7.jirjirakirani.com.
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇩🇪 德国 (Germany) 01
-  - 🇩🇪 德国 (Germany) 02 ⚠R
-  - 🇩🇪 德国 (Germany) 03
+  - 🇩🇪 德国 (Germany) 02
+  - 🇩🇪 德国 (Germany) 03 R46
   - 🇩🇪 德国 (Germany) 04
   - 🇩🇪 德国 (Germany) 05
-  - 🇩🇪 德国 (Germany) 06
-  - 🇩🇪 德国 (Germany) 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇩🇪 德国 (Germany) 01
-  - 🇩🇪 德国 (Germany) 02 ⚠R
-  - 🇩🇪 德国 (Germany) 03
+  - 🇩🇪 德国 (Germany) 02
+  - 🇩🇪 德国 (Germany) 03 R46
   - 🇩🇪 德国 (Germany) 04
   - 🇩🇪 德国 (Germany) 05
-  - 🇩🇪 德国 (Germany) 06
-  - 🇩🇪 德国 (Germany) 07
 rules:
 - MATCH,PROXIES

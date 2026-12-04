@@ -4,15 +4,16 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇬 新加坡 (Singapore) 01 R51
-  server: 68.183.227.45
-  port: 8080
+- name: 🇸🇬 新加坡 (Singapore) 01 R57
+  server: 172.236.139.236
+  port: 443
   udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  type: hysteria2
+  password: a305ac08-d136-11ee-b6db-f23c91cfbbc9
+  sni: 335ff608-tpneo0-tujecz-1qkeg.sg7.hyhuawei.com
+  skip-cert-verify: false
 - name: 🇸🇬 新加坡 (Singapore) 02 R51
-  server: 68.183.227.4
+  server: 128.199.172.224
   port: 8080
   udp: true
   type: ss
@@ -26,45 +27,65 @@ proxies:
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 04 R51
+  server: 68.183.227.45
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 05 R51
   server: 68.183.235.240
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 05 R56
-  server: sg.sth-outline.giize.com
-  port: 1081
+- name: 🇸🇬 新加坡 (Singapore) 06 R51
+  server: 68.183.235.122
+  port: 8080
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: vuguVfag2Zt5GjVeOGAp4A
-- name: 🇸🇬 新加坡 (Singapore) 06 R54
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 07 R51
+  server: 68.183.227.4
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 08
+  server: 45.32.126.249
+  port: 443
+  udp: true
+  type: vless
+  uuid: 96288035-2526-4bc6-83f2-efbe3814d6c3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk
+    short-id: aac3e885ab704d81
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 09 R54
   server: 128.1.186.73
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 07 R56
-  server: 172.104.55.246
-  port: 443
+- name: 🇸🇬 新加坡 (Singapore) 10
+  server: support.zoom.us
+  port: 80
   udp: true
   type: vless
-  uuid: 076799f8-d922-4bf1-805d-e758e6eb925f
-  tls: true
-  servername: free.server.darknetlk.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 08 R56
-  server: c1f25bdb-tmm5c0-tmj4pk-1kcpe.sg7.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 3f514ea2-4662-11ed-a8bf-f23c91cfbbc9
-  sni: c1f25bdb-tmm5c0-tmj4pk-1kcpe.sg7.hyhuawei.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 09
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg2.encryzon.com
+- name: 🇸🇬 新加坡 (Singapore) 11
   server: 170.114.52.2
   port: 443
   udp: true
@@ -79,48 +100,55 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇸🇬 新加坡 (Singapore) 10
-  server: cloudzy.tvbs747.eu.cc
-  port: 443
+- name: 🇸🇬 新加坡 (Singapore) 12
+  server: 141.193.213.20
+  port: 8443
   udp: true
-  type: vless
-  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: cloudzy.tvbs747.eu.cc
+  servername: matrix.phonicsindia.mobi
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /vless
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇸🇬 新加坡 (Singapore) 01 R51
+  - 🇸🇬 新加坡 (Singapore) 01 R57
   - 🇸🇬 新加坡 (Singapore) 02 R51
   - 🇸🇬 新加坡 (Singapore) 03 R51
   - 🇸🇬 新加坡 (Singapore) 04 R51
-  - 🇸🇬 新加坡 (Singapore) 05 R56
-  - 🇸🇬 新加坡 (Singapore) 06 R54
-  - 🇸🇬 新加坡 (Singapore) 07 R56
-  - 🇸🇬 新加坡 (Singapore) 08 R56
-  - 🇸🇬 新加坡 (Singapore) 09
+  - 🇸🇬 新加坡 (Singapore) 05 R51
+  - 🇸🇬 新加坡 (Singapore) 06 R51
+  - 🇸🇬 新加坡 (Singapore) 07 R51
+  - 🇸🇬 新加坡 (Singapore) 08
+  - 🇸🇬 新加坡 (Singapore) 09 R54
   - 🇸🇬 新加坡 (Singapore) 10
+  - 🇸🇬 新加坡 (Singapore) 11
+  - 🇸🇬 新加坡 (Singapore) 12
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇬 新加坡 (Singapore) 01 R51
+  - 🇸🇬 新加坡 (Singapore) 01 R57
   - 🇸🇬 新加坡 (Singapore) 02 R51
   - 🇸🇬 新加坡 (Singapore) 03 R51
   - 🇸🇬 新加坡 (Singapore) 04 R51
-  - 🇸🇬 新加坡 (Singapore) 05 R56
-  - 🇸🇬 新加坡 (Singapore) 06 R54
-  - 🇸🇬 新加坡 (Singapore) 07 R56
-  - 🇸🇬 新加坡 (Singapore) 08 R56
-  - 🇸🇬 新加坡 (Singapore) 09
+  - 🇸🇬 新加坡 (Singapore) 05 R51
+  - 🇸🇬 新加坡 (Singapore) 06 R51
+  - 🇸🇬 新加坡 (Singapore) 07 R51
+  - 🇸🇬 新加坡 (Singapore) 08
+  - 🇸🇬 新加坡 (Singapore) 09 R54
   - 🇸🇬 新加坡 (Singapore) 10
+  - 🇸🇬 新加坡 (Singapore) 11
+  - 🇸🇬 新加坡 (Singapore) 12
 rules:
 - MATCH,PROXIES
