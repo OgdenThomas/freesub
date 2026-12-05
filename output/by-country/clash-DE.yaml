@@ -5,47 +5,41 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01
-  server: 204.168.184.38
-  port: 8443
+  server: 104.21.54.6
+  port: 443
   udp: true
   type: vless
-  uuid: c414a4dd-8d6f-48e3-a5b9-e5be24d28117
-  flow: xtls-rprx-vision
+  uuid: dd2525ab-e5b7-58c4-a9b4-511100000001
   tls: true
-  reality-opts:
-    public-key: 4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U
-    short-id: af6bd9c40ec3b19b
-  servername: sberbank.ru
+  servername: xtdp.akaram-5624-cba.workers.dev
+  skip-cert-verify: false
   client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xtdp.akaram-5624-cba.workers.dev
 - name: 🇩🇪 德国 (Germany) 02
-  server: fdd919g.de40.hopnode.icu
+  server: 201.8.71.251
   port: 443
   udp: true
   type: vless
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  tls: true
-  reality-opts:
-    public-key: 0_Q2mimWsTx9hOnAYlXSUkiFPP599SLbsjHpLWOHMzE
-    short-id: 9e2a54a22596a95d
-  servername: fdd919g.de40.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ef359a01db50
-- name: 🇩🇪 德国 (Germany) 03
-  server: 153.56.229.218
-  port: 443
-  udp: true
-  type: vless
-  uuid: ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
   tls: true
   reality-opts:
     public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
     short-id: e572b6579ea525d4
   servername: 71b840t.de7.h1clayd.click
   client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 03 R46
+  server: 57.129.113.16
+  port: 8388
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
 - name: 🇩🇪 德国 (Germany) 04
-  server: 91.107.162.0
+  server: hw7.jirjirakirani.com
   port: 993
   udp: true
   type: vless
@@ -59,23 +53,40 @@ proxies:
     headers:
       Host: hw7.jirjirakirani.com.
 - name: 🇩🇪 德国 (Germany) 05
-  server: demsn.welnax.ir
-  port: 9443
+  server: xray-c02-3pkt1e.cranl.net
+  port: 443
   udp: true
   type: vless
-  uuid: 7a46821a-fbd6-36e8-6a92-31b25d114920
-  flow: xtls-rprx-vision
+  uuid: 7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370
   tls: true
-  servername: demsn.welnax.ir
+  servername: xray-c02-3pkt1e.cranl.net
   skip-cert-verify: false
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 06 R46
-  server: 57.129.113.16
-  port: 8388
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: xray-c02-3pkt1e.cranl.net
+- name: 🇩🇪 德国 (Germany) 06
+  server: sandstone.gerqix.online
+  port: 443
+  udp: true
+  type: vless
+  uuid: b657eb3a-4e0f-41e2-9b97-e82652fde245
+  tls: true
+  servername: sandstone.gerqix.online
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.de6.v1
+- name: 🇩🇪 德国 (Germany) 07
+  server: n2.cover20.ir
+  port: 13641
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
+  password: ZZu2vQ3ukNny+Zcp3oNnR+l5ULteLHfwE71r6eFSeRA=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,10 +94,11 @@ proxy-groups:
   - AUTO
   - 🇩🇪 德国 (Germany) 01
   - 🇩🇪 德国 (Germany) 02
-  - 🇩🇪 德国 (Germany) 03
+  - 🇩🇪 德国 (Germany) 03 R46
   - 🇩🇪 德国 (Germany) 04
   - 🇩🇪 德国 (Germany) 05
-  - 🇩🇪 德国 (Germany) 06 R46
+  - 🇩🇪 德国 (Germany) 06
+  - 🇩🇪 德国 (Germany) 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -94,9 +106,10 @@ proxy-groups:
   proxies:
   - 🇩🇪 德国 (Germany) 01
   - 🇩🇪 德国 (Germany) 02
-  - 🇩🇪 德国 (Germany) 03
+  - 🇩🇪 德国 (Germany) 03 R46
   - 🇩🇪 德国 (Germany) 04
   - 🇩🇪 德国 (Germany) 05
-  - 🇩🇪 德国 (Germany) 06 R46
+  - 🇩🇪 德国 (Germany) 06
+  - 🇩🇪 德国 (Germany) 07
 rules:
 - MATCH,PROXIES
