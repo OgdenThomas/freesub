@@ -5,20 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01
-  server: 172.67.155.222
+  server: 185.134.203.106
   port: 443
   udp: true
   type: vless
-  uuid: 82b279c6-5cba-3a96-f8bd-780a00000035
+  uuid: c9dcf142-10a2-4864-8359-71d4a211b512
+  flow: xtls-rprx-vision
   tls: true
-  servername: pi7ews-woj41w-7wx0gk.ho3ein13-3af.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /sync
-    headers:
-      Host: pi7ews-woj41w-7wx0gk.ho3ein13-3af.workers.dev
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  servername: 1.3.3.7
+  client-fingerprint: firefox
 - name: 🇳🇱 荷兰 (Netherlands) 02
   server: 193.3.189.14
   port: 443
@@ -30,20 +28,20 @@ proxies:
     public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
     short-id: 8bb8b79f1b956c75
   servername: ea3933t.fi1.h1clayd.click
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇳🇱 荷兰 (Netherlands) 03
-  server: 185.134.203.106
-  port: 443
+  server: 89.105.208.118
+  port: 2083
   udp: true
   type: vless
-  uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
-  flow: xtls-rprx-vision
+  uuid: 1a6063be-dacc-484b-aa0f-42e91e3df5bd
   tls: true
-  reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: db04ce8bdb8900f1
-  servername: api.vk.me
+  servername: onecloudstream.com
+  skip-cert-verify: false
   client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless-ws
 - name: 🇳🇱 荷兰 (Netherlands) 04
   server: 8d3887t.nl25.h1clayd.shop
   port: 443
@@ -57,22 +55,7 @@ proxies:
   servername: 8d3887t.nl25.h1clayd.shop
   client-fingerprint: chrome
 - name: 🇳🇱 荷兰 (Netherlands) 05
-  server: 45.88.176.232
-  port: 24476
-  udp: true
-  type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  tls: true
-  reality-opts:
-    public-key: m-mEwvXLTkkE8MgtmyVzTwEOl_deiiepHav6McPkZ30
-    short-id: ca97165046a795de
-  servername: d58353g.nl5.h1clayd.lol
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 29f03bb27727
-- name: 🇳🇱 荷兰 (Netherlands) 06
-  server: 5.23.53.44
+  server: baza221.wba-pn.ru
   port: 443
   udp: true
   type: vless
@@ -80,35 +63,10 @@ proxies:
   tls: true
   servername: baza221.wba-pn.ru
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: edge
   network: ws
   ws-opts:
     path: /
-- name: 🇳🇱 荷兰 (Netherlands) 07
-  server: 164.37.224.238
-  port: 443
-  udp: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI
-    short-id: 8956c57cb4c4f8d2
-  servername: f0d7aft.nl13.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 08
-  server: 130.12.242.106
-  port: 443
-  udp: true
-  type: vless
-  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
-    short-id: 15affa0af66dfc79
-  servername: deepl.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -119,9 +77,6 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 03
   - 🇳🇱 荷兰 (Netherlands) 04
   - 🇳🇱 荷兰 (Netherlands) 05
-  - 🇳🇱 荷兰 (Netherlands) 06
-  - 🇳🇱 荷兰 (Netherlands) 07
-  - 🇳🇱 荷兰 (Netherlands) 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -132,8 +87,5 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 03
   - 🇳🇱 荷兰 (Netherlands) 04
   - 🇳🇱 荷兰 (Netherlands) 05
-  - 🇳🇱 荷兰 (Netherlands) 06
-  - 🇳🇱 荷兰 (Netherlands) 07
-  - 🇳🇱 荷兰 (Netherlands) 08
 rules:
 - MATCH,PROXIES

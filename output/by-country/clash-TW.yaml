@@ -17,32 +17,17 @@ proxies:
     short-id: 5524f861c3b5d537
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 02
-  server: 202.160.76.247
-  port: 51121
-  udp: true
-  type: vless
-  uuid: 027b3aee-845e-4885-a213-f4b3dedf2635
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: m4-SEGMumgfL6cwukmKZsJDg4EGRJfh4I6ZOJ3BL-zg
-    short-id: 8a27f139
-  servername: apple.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇼 中国台湾 (Taiwan) 01
-  - 🇹🇼 中国台湾 (Taiwan) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇼 中国台湾 (Taiwan) 01
-  - 🇹🇼 中国台湾 (Taiwan) 02
 rules:
 - MATCH,PROXIES

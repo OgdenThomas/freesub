@@ -5,41 +5,33 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01
-  server: 104.21.54.6
-  port: 443
+  server: 178.104.236.189
+  port: 8455
   udp: true
   type: vless
-  uuid: dd2525ab-e5b7-58c4-a9b4-511100000001
-  tls: true
-  servername: xtdp.akaram-5624-cba.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xtdp.akaram-5624-cba.workers.dev
-- name: 🇩🇪 德国 (Germany) 02
-  server: 201.8.71.251
-  port: 443
-  udp: true
-  type: vless
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  uuid: d321f7ae-eb2d-493e-b8fe-0d72bf37a326
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-    short-id: e572b6579ea525d4
-  servername: 71b840t.de7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 03 R46
-  server: 57.129.113.16
-  port: 8388
+    public-key: Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA
+    short-id: 802d309a6102f126
+  servername: ads.x5.ru
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 02
+  server: 177.3.216.57
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-- name: 🇩🇪 德国 (Germany) 04
-  server: hw7.jirjirakirani.com
+  type: vless
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+  servername: tradingview.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 03
+  server: 91.107.162.0
   port: 993
   udp: true
   type: vless
@@ -52,41 +44,79 @@ proxies:
     path: /
     headers:
       Host: hw7.jirjirakirani.com.
-- name: 🇩🇪 德国 (Germany) 05
-  server: xray-c02-3pkt1e.cranl.net
+- name: 🇩🇪 德国 (Germany) 04
+  server: 201.8.71.251
   port: 443
   udp: true
   type: vless
-  uuid: 7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
   tls: true
-  servername: xray-c02-3pkt1e.cranl.net
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  servername: 71b840t.de7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 05
+  server: d2hplu8rn1zhez.cloudfront.net
+  port: 443
+  udp: true
+  type: vless
+  uuid: f17a82cc-4b2b-49bc-8875-51c43cc49c36
+  tls: true
+  servername: d2hplu8rn1zhez.cloudfront.net
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /api/v3/ws/events
+- name: 🇩🇪 德国 (Germany) 06
+  server: ger.dimoby.ir
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 97e0173a-04cd-4854-ba6c-38e20556c5c3
+  tls: true
+  servername: ger.dimoby.ir
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /vless
-    headers:
-      Host: xray-c02-3pkt1e.cranl.net
-- name: 🇩🇪 德国 (Germany) 06
-  server: sandstone.gerqix.online
-  port: 443
+    path: /
+- name: 🇩🇪 德国 (Germany) 07
+  server: static.237.152.62.46.clients.your-server.de
+  port: 8009
   udp: true
   type: vless
-  uuid: b657eb3a-4e0f-41e2-9b97-e82652fde245
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
   tls: true
-  servername: sandstone.gerqix.online
+  servername: hy.cksurge.ir
   skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: glush.de6.v1
-- name: 🇩🇪 德国 (Germany) 07
-  server: n2.cover20.ir
-  port: 13641
+  client-fingerprint: edge
+- name: 🇩🇪 德国 (Germany) 08
+  server: 178.105.180.142
+  port: 4443
+  udp: true
+  type: vmess
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  alterId: 0
+  cipher: auto
+- name: 🇩🇪 德国 (Germany) 09 R46
+  server: 57.129.113.16
+  port: 8388
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: ZZu2vQ3ukNny+Zcp3oNnR+l5ULteLHfwE71r6eFSeRA=
+  password: NcAXc0UZI6yQJE1p8QmOv8
+- name: 🇩🇪 德国 (Germany) 10
+  server: gery.dimoby.ir
+  port: 80
+  udp: true
+  type: vless
+  uuid: 3b91c6b2-d867-43ff-be4b-5d0fea797110
+  network: ws
+  ws-opts:
+    path: /WEbSOCKLET
+    headers:
+      Host: gery.dimoby.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -94,11 +124,14 @@ proxy-groups:
   - AUTO
   - 🇩🇪 德国 (Germany) 01
   - 🇩🇪 德国 (Germany) 02
-  - 🇩🇪 德国 (Germany) 03 R46
+  - 🇩🇪 德国 (Germany) 03
   - 🇩🇪 德国 (Germany) 04
   - 🇩🇪 德国 (Germany) 05
   - 🇩🇪 德国 (Germany) 06
   - 🇩🇪 德国 (Germany) 07
+  - 🇩🇪 德国 (Germany) 08
+  - 🇩🇪 德国 (Germany) 09 R46
+  - 🇩🇪 德国 (Germany) 10
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -106,10 +139,13 @@ proxy-groups:
   proxies:
   - 🇩🇪 德国 (Germany) 01
   - 🇩🇪 德国 (Germany) 02
-  - 🇩🇪 德国 (Germany) 03 R46
+  - 🇩🇪 德国 (Germany) 03
   - 🇩🇪 德国 (Germany) 04
   - 🇩🇪 德国 (Germany) 05
   - 🇩🇪 德国 (Germany) 06
   - 🇩🇪 德国 (Germany) 07
+  - 🇩🇪 德国 (Germany) 08
+  - 🇩🇪 德国 (Germany) 09 R46
+  - 🇩🇪 德国 (Germany) 10
 rules:
 - MATCH,PROXIES
