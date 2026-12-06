@@ -1,0 +1,35 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
+  server: tww.cf.877774.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2c366360-0333-4738-9423-6d5b378e3594
+  tls: true
+  servername: tw1.bbusxxxh.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: tw1.bbusxxxh.top
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
+rules:
+- MATCH,PROXIES

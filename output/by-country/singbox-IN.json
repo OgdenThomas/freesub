@@ -5,22 +5,24 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 01",
-      "server": "13.143.137.15",
-      "server_port": 31001,
-      "uuid": "400a220c-4092-4a6c-96e5-55d63d88eb67",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇮🇳 印度 (India) 01",
+      "server": "wallweb-f078.shipzo.tech",
+      "server_port": 443,
+      "uuid": "781d1198-acd2-4aa9-a823-6452b469a330",
       "tls": {
         "enabled": true,
-        "server_name": "a7e9803d2255.j.cloudfront.hls.ttvnw.net",
+        "server_name": "wallweb-f078.shipzo.tech",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc",
-          "short_id": "5bc6cbb663c9561d"
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "wallweb-f078.shipzo.tech"
         }
       }
     },
@@ -29,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇸 西班牙 (Spain) 01"
+        "🇮🇳 印度 (India) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇸 西班牙 (Spain) 01"
+        "🇮🇳 印度 (India) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
