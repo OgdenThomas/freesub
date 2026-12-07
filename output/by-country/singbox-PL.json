@@ -4,40 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 01",
-      "server": "51.83.225.123",
-      "server_port": 1080,
-      "method": "aes-256-gcm",
-      "password": "tQEAA77-kx0ciqh-3lu_pIlD"
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 02",
-      "server": "153.56.231.249",
-      "server_port": 443,
-      "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-      "tls": {
-        "enabled": true,
-        "server_name": "b1fca7g.pl11.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ",
-          "short_id": "761e084bfa7e0c78"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "9de69a52a650"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 03",
       "server": "89.40.1.66",
       "server_port": 443,
       "uuid": "3f726ef3-1385-4715-9ca8-f3513c687240",
@@ -64,18 +32,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 波兰 (Poland) 01",
-        "🇵🇱 波兰 (Poland) 02",
-        "🇵🇱 波兰 (Poland) 03"
+        "🇵🇱 波兰 (Poland) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 波兰 (Poland) 01",
-        "🇵🇱 波兰 (Poland) 02",
-        "🇵🇱 波兰 (Poland) 03"
+        "🇵🇱 波兰 (Poland) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

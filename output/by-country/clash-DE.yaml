@@ -4,28 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 德国 (Germany) 01
-  server: 151.241.173.112
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1e938e70-de83-4ab3-94dd-7413e5341366
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk
-    short-id: 8a8fb1485bee7c6b
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 02
-  server: 177.3.221.167
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  sni: de-reserv.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 03 R66
+- name: 🇩🇪 德国 (Germany) 01 R66
   server: 172.104.240.130
   port: 8080
   udp: true
@@ -38,31 +17,61 @@ proxies:
     path: /vmess
     headers:
       Host: vlesse.fsonwon.tech
-- name: 🇩🇪 德国 (Germany) 04
-  server: 162.159.152.118
-  port: 2083
+- name: 🇩🇪 德国 (Germany) 02
+  server: 177.3.216.57
+  port: 443
   udp: true
   type: vless
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  flow: xtls-rprx-vision
   tls: true
-  servername: site.check-looks.space
+  reality-opts:
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+  servername: tradingview.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 03
+  server: 151.241.173.112
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1e938e70-de83-4ab3-94dd-7413e5341366
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk
+    short-id: 8a8fb1485bee7c6b
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 04 R66
+  server: vlesse.fsonwon.tech
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: vlesse.fsonwon.tech
   skip-cert-verify: false
-  client-fingerprint: edge
   network: ws
   ws-opts:
-    path: /
+    path: /vmess
     headers:
-      Host: site.check-looks.space
+      Host: vlesse.fsonwon.tech
 - name: 🇩🇪 德国 (Germany) 05
-  server: 46.62.152.237
-  port: 8009
+  server: 132.243.163.125
+  port: 443
   udp: true
   type: vless
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
   tls: true
-  servername: hy.cksurge.ir
-  skip-cert-verify: false
-  client-fingerprint: edge
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: 6976d670818644cc
+  servername: 4935e4t.de25.h1clayd.click
+  client-fingerprint: chrome
 - name: 🇩🇪 德国 (Germany) 06
   server: 49.12.106.247
   port: 8443
@@ -73,27 +82,75 @@ proxies:
   skip-cert-verify: false
   obfs: salamander
   obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI
+- name: 🇩🇪 德国 (Germany) 07
+  server: 104.17.145.145
+  port: 2083
+  udp: true
+  type: vless
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
+  servername: site.check-looks.space
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🇩🇪 德国 (Germany) 08 R46
+  server: 57.129.113.16
+  port: 8388
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+- name: 🇩🇪 德国 (Germany) 09
+  server: 31.58.118.183
+  port: 443
+  udp: true
+  type: hysteria2
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: dc1.evilnet.lat
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 10
+  server: 46.62.152.237
+  port: 8009
+  udp: true
+  type: vless
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  tls: true
+  servername: hy.cksurge.ir
+  skip-cert-verify: false
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 (Germany) 01
+  - 🇩🇪 德国 (Germany) 01 R66
   - 🇩🇪 德国 (Germany) 02
-  - 🇩🇪 德国 (Germany) 03 R66
-  - 🇩🇪 德国 (Germany) 04
+  - 🇩🇪 德国 (Germany) 03
+  - 🇩🇪 德国 (Germany) 04 R66
   - 🇩🇪 德国 (Germany) 05
   - 🇩🇪 德国 (Germany) 06
+  - 🇩🇪 德国 (Germany) 07
+  - 🇩🇪 德国 (Germany) 08 R46
+  - 🇩🇪 德国 (Germany) 09
+  - 🇩🇪 德国 (Germany) 10
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 (Germany) 01
+  - 🇩🇪 德国 (Germany) 01 R66
   - 🇩🇪 德国 (Germany) 02
-  - 🇩🇪 德国 (Germany) 03 R66
-  - 🇩🇪 德国 (Germany) 04
+  - 🇩🇪 德国 (Germany) 03
+  - 🇩🇪 德国 (Germany) 04 R66
   - 🇩🇪 德国 (Germany) 05
   - 🇩🇪 德国 (Germany) 06
+  - 🇩🇪 德国 (Germany) 07
+  - 🇩🇪 德国 (Germany) 08 R46
+  - 🇩🇪 德国 (Germany) 09
+  - 🇩🇪 德国 (Germany) 10
 rules:
 - MATCH,PROXIES

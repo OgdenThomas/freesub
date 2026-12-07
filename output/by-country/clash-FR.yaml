@@ -5,60 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 R41
-  server: 91.134.35.72
-  port: 1270
+  server: 9.247.23.153
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+  client-fingerprint: firefox
 - name: 🇫🇷 法国 (France) 02 R41
-  server: 9.247.23.243
+  server: fr3.starmy.store
   port: 443
   udp: true
   type: vless
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: crops-video.download
-  client-fingerprint: firefox
+    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+    short-id: ee91aef543760cea
+  servername: fr3.starmy.store
+  client-fingerprint: chrome
 - name: 🇫🇷 法国 (France) 03 R41
-  server: 37.235.217.201
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: crops-video.download
-  client-fingerprint: firefox
-- name: 🇫🇷 法国 (France) 04 R41
-  server: 46.105.222.155
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 05 R64
-  server: 136.176.67.243
-  port: 8443
-  udp: true
-  type: trojan
-  password: 3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV
-  sni: fr.pipewer.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 06 R41
   server: 212.16.92.154
   port: 443
   udp: true
@@ -70,7 +41,53 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: crops-video.download
   client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 04 R41
+  server: 46.105.222.153
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 05 R41
+  server: 91.134.35.72
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 06
+  server: 177.202.118.69
+  port: 3356
+  udp: true
+  type: vless
+  uuid: f4068b0c-ce37-4de2-9652-9e6dd86a5d49
+  tls: true
+  servername: fr1-v6k.wcloud.su
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
 - name: 🇫🇷 法国 (France) 07 R41
+  server: 46.105.222.156
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 08 R41
   server: 46.105.222.157
   port: 1270
   udp: true
@@ -81,8 +98,16 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 08
-  server: 172.67.160.81
+- name: 🇫🇷 法国 (France) 09 R64
+  server: 136.176.67.243
+  port: 8443
+  udp: true
+  type: trojan
+  password: 3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV
+  sni: fr.pipewer.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 10
+  server: 104.21.74.169
   port: 443
   udp: true
   type: vless
@@ -96,7 +121,7 @@ proxies:
     path: /c97ad0fae176
     headers:
       Host: net-v.bitfabric.cam
-- name: 🇫🇷 法国 (France) 09
+- name: 🇫🇷 法国 (France) 11
   server: 77.216.138.73
   port: 2083
   udp: true
@@ -113,11 +138,13 @@ proxy-groups:
   - 🇫🇷 法国 (France) 02 R41
   - 🇫🇷 法国 (France) 03 R41
   - 🇫🇷 法国 (France) 04 R41
-  - 🇫🇷 法国 (France) 05 R64
-  - 🇫🇷 法国 (France) 06 R41
+  - 🇫🇷 法国 (France) 05 R41
+  - 🇫🇷 法国 (France) 06
   - 🇫🇷 法国 (France) 07 R41
-  - 🇫🇷 法国 (France) 08
-  - 🇫🇷 法国 (France) 09
+  - 🇫🇷 法国 (France) 08 R41
+  - 🇫🇷 法国 (France) 09 R64
+  - 🇫🇷 法国 (France) 10
+  - 🇫🇷 法国 (France) 11
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -127,10 +154,12 @@ proxy-groups:
   - 🇫🇷 法国 (France) 02 R41
   - 🇫🇷 法国 (France) 03 R41
   - 🇫🇷 法国 (France) 04 R41
-  - 🇫🇷 法国 (France) 05 R64
-  - 🇫🇷 法国 (France) 06 R41
+  - 🇫🇷 法国 (France) 05 R41
+  - 🇫🇷 法国 (France) 06
   - 🇫🇷 法国 (France) 07 R41
-  - 🇫🇷 法国 (France) 08
-  - 🇫🇷 法国 (France) 09
+  - 🇫🇷 法国 (France) 08 R41
+  - 🇫🇷 法国 (France) 09 R64
+  - 🇫🇷 法国 (France) 10
+  - 🇫🇷 法国 (France) 11
 rules:
 - MATCH,PROXIES
