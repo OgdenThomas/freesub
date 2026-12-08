@@ -1,0 +1,35 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇨🇦 加拿大 (Canada) 01 (家宽)
+  server: 172.67.213.119
+  port: 443
+  udp: true
+  type: vless
+  uuid: 34828cb8-369c-4aae-8814-24c2e4e60559
+  tls: true
+  servername: ghaymah-3482-proxy.1w-allw-eb-2.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: ghaymah-3482-proxy.1w-allw-eb-2.workers.dev
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇨🇦 加拿大 (Canada) 01 (家宽)
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇨🇦 加拿大 (Canada) 01 (家宽)
+rules:
+- MATCH,PROXIES

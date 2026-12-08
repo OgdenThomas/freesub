@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01
-  server: 217.60.147.54
-  port: 443
-  udp: true
-  type: vless
-  uuid: c92f130b-7679-49eb-9473-8b6fea5dd0cf
-  tls: true
-  servername: 217.60.147.54
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇦🇪 阿联酋 (UAE) 02
   server: 89.125.151.127
   port: 443
   udp: true
@@ -30,13 +17,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇦🇪 阿联酋 (UAE) 01
-  - 🇦🇪 阿联酋 (UAE) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇦🇪 阿联酋 (UAE) 01
-  - 🇦🇪 阿联酋 (UAE) 02
 rules:
 - MATCH,PROXIES

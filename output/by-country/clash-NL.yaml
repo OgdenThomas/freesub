@@ -5,53 +5,36 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01
-  server: 185.255.115.192
+  server: 162.159.152.4
   port: 443
   udp: true
   type: vless
-  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
   tls: true
-  reality-opts:
-    public-key: IkpT9FIW_SMUkSTHBRfdWIUaAERpvKkTse4W8W-6B0s
-    short-id: 465145ffa95dc4b5
-  servername: c9a886g.nl6.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: cb4b4d890dd8
-- name: 🇳🇱 荷兰 (Netherlands) 02
-  server: 152.53.106.143
-  port: 2342
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 2bueDRvM0TvY7ttZCGy9AB
-- name: 🇳🇱 荷兰 (Netherlands) 03
-  server: 193.3.189.14
-  port: 443
-  udp: true
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  tls: true
-  reality-opts:
-    public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
-    short-id: 8bb8b79f1b956c75
-  servername: ea3933t.fi1.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 04
-  server: 177.202.118.3
-  port: 3103
-  udp: true
-  type: vless
-  uuid: f4068b0c-ce37-4de2-9652-9e6dd86a5d49
-  tls: true
-  servername: nl2-ykb86k.vpvr4ib84nuv6hdkt.ru
+  servername: rayan-007.maxima.dpdns.org
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: rayan-007.maxima.dpdns.org
+- name: 🇳🇱 荷兰 (Netherlands) 02
+  server: nl-egl-1.opentun.net
+  port: 8443
+  udp: true
+  type: vless
+  uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
+  tls: true
+  reality-opts:
+    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
+    short-id: be7988e8
+  servername: www.bing.com
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
-    grpc-service-name: grpc
-- name: 🇳🇱 荷兰 (Netherlands) 05
+    grpc-service-name: opentun-grpc
+- name: 🇳🇱 荷兰 (Netherlands) 03
   server: 5.39.223.19
   port: 443
   udp: true
@@ -63,28 +46,28 @@ proxies:
     public-key: BeEUQshz_u54FTx8_szLoiIgeC8oOB2faHrE9m4_SG0
     short-id: 2f
   servername: dl.google.com
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 06
-  server: 159.194.246.98
-  port: 2053
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 04
+  server: 152.53.106.143
+  port: 2342
   udp: true
-  type: trojan
-  password: 5GLNLmNZFM
-  sni: 159.194.246.98
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 07
-  server: 164.5.225.125
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 2bueDRvM0TvY7ttZCGy9AB
+- name: 🇳🇱 荷兰 (Netherlands) 05
+  server: 185.134.203.106
   port: 443
   udp: true
   type: vless
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  uuid: 11fbe374-35e9-45f7-8402-01a7b6842768
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 08
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  servername: 1.3.3.7
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 06
   server: 130.12.242.106
   port: 443
   udp: true
@@ -97,21 +80,54 @@ proxies:
     short-id: 15affa0af66dfc79
   servername: deepl.com
   client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 09
-  server: fcfb68g.nl28.nodegate.club
+- name: 🇳🇱 荷兰 (Netherlands) 07
+  server: 193.3.189.14
   port: 443
   udp: true
   type: vless
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   tls: true
   reality-opts:
-    public-key: _3KAzl_eW7p1PXOdYMulQQvFTcXOv3UK9l3iZjCIlXs
-    short-id: 69168c6957418f5a
-  servername: fcfb68g.nl28.nodegate.club
+    public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
+    short-id: 8bb8b79f1b956c75
+  servername: ea3933t.fi1.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 08
+  server: 13.141.51.162
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  servername: 55661dt.nl9.hopnode.icu
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 8cafe89a2a70
+- name: 🇳🇱 荷兰 (Netherlands) 09
+  server: 8d3887t.nl25.h1clayd.shop
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  tls: true
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 10
+  server: 164.37.224.238
+  port: 443
+  udp: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI
+    short-id: 8956c57cb4c4f8d2
+  servername: f0d7aft.nl13.h1clayd.click
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -126,6 +142,7 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 07
   - 🇳🇱 荷兰 (Netherlands) 08
   - 🇳🇱 荷兰 (Netherlands) 09
+  - 🇳🇱 荷兰 (Netherlands) 10
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -140,5 +157,6 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 07
   - 🇳🇱 荷兰 (Netherlands) 08
   - 🇳🇱 荷兰 (Netherlands) 09
+  - 🇳🇱 荷兰 (Netherlands) 10
 rules:
 - MATCH,PROXIES
