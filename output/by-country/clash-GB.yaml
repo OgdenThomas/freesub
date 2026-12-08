@@ -4,54 +4,15 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇧 英国 (United Kingdom) 01
-  server: 104.194.145.26
-  port: 35546
+- name: 🇬🇧 英国 (United Kingdom) 01 R58
+  server: gb011.fjolskylduoryggisverndar.com
+  port: 443
   udp: true
-  type: vless
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  sni: gb011.fjolskylduoryggisverndar.com
+  skip-cert-verify: false
 - name: 🇬🇧 英国 (United Kingdom) 02
-  server: de-fra-2.opentun.net
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
-  tls: true
-  reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  servername: www.bing.com
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: opentun-grpc
-- name: 🇬🇧 英国 (United Kingdom) 03
-  server: de-fra-2.opentun.net
-  port: 443
-  udp: true
-  type: vless
-  uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  servername: www.bing.com
-  client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 04
-  server: 82.148.230.250
-  port: 443
-  udp: true
-  type: vless
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
-    short-id: 34d522eb873ccc55
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 05
   server: 45.61.138.145
   port: 443
   udp: true
@@ -60,19 +21,11 @@ proxies:
   tls: true
   servername: lond-1.turbo-tunnel.com
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: assets0949de8b9829
-- name: 🇬🇧 英国 (United Kingdom) 06 R58
-  server: gb011.fjolskylduoryggisverndar.com
-  port: 443
-  udp: true
-  type: anytls
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  sni: gb011.fjolskylduoryggisverndar.com
-  skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 07 R56
+- name: 🇬🇧 英国 (United Kingdom) 03 R56
   server: uk01a.anyco.vip
   port: 443
   udp: true
@@ -88,7 +41,7 @@ proxies:
     path: /ccLS/fsldse_192.m3u8
     headers:
       Host: www.bing.com
-- name: 🇬🇧 英国 (United Kingdom) 08 R58
+- name: 🇬🇧 英国 (United Kingdom) 04 R58
   server: gb002.fjolskylduoryggisverndar.com
   port: 443
   udp: true
@@ -101,26 +54,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇬🇧 英国 (United Kingdom) 01
+  - 🇬🇧 英国 (United Kingdom) 01 R58
   - 🇬🇧 英国 (United Kingdom) 02
-  - 🇬🇧 英国 (United Kingdom) 03
-  - 🇬🇧 英国 (United Kingdom) 04
-  - 🇬🇧 英国 (United Kingdom) 05
-  - 🇬🇧 英国 (United Kingdom) 06 R58
-  - 🇬🇧 英国 (United Kingdom) 07 R56
-  - 🇬🇧 英国 (United Kingdom) 08 R58
+  - 🇬🇧 英国 (United Kingdom) 03 R56
+  - 🇬🇧 英国 (United Kingdom) 04 R58
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇧 英国 (United Kingdom) 01
+  - 🇬🇧 英国 (United Kingdom) 01 R58
   - 🇬🇧 英国 (United Kingdom) 02
-  - 🇬🇧 英国 (United Kingdom) 03
-  - 🇬🇧 英国 (United Kingdom) 04
-  - 🇬🇧 英国 (United Kingdom) 05
-  - 🇬🇧 英国 (United Kingdom) 06 R58
-  - 🇬🇧 英国 (United Kingdom) 07 R56
-  - 🇬🇧 英国 (United Kingdom) 08 R58
+  - 🇬🇧 英国 (United Kingdom) 03 R56
+  - 🇬🇧 英国 (United Kingdom) 04 R58
 rules:
 - MATCH,PROXIES

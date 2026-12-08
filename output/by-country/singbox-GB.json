@@ -4,101 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 01",
-      "server": "104.194.145.26",
-      "server_port": 35546,
-      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 02",
-      "server": "de-fra-2.opentun.net",
-      "server_port": 8443,
-      "uuid": "1b62ebfb-0329-42c5-b26c-358c9efa8a14",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.bing.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA",
-          "short_id": "be7988e8"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "opentun-grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 03",
-      "server": "de-fra-2.opentun.net",
-      "server_port": 443,
-      "uuid": "faf1e445-794c-4c2d-8838-ccd886c99e8b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.bing.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA",
-          "short_id": "be7988e8"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 04",
-      "server": "82.148.230.250",
-      "server_port": 443,
-      "uuid": "bc912911-ebd1-4df7-85aa-8173ff03637c",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg",
-          "short_id": "34d522eb873ccc55"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 05",
-      "server": "45.61.138.145",
-      "server_port": 443,
-      "uuid": "afaa13a7-f578-4d29-9396-caf1cc7fe49b",
-      "tls": {
-        "enabled": true,
-        "server_name": "lond-1.turbo-tunnel.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "assets0949de8b9829"
-      }
-    },
-    {
       "type": "anytls",
-      "tag": "🇬🇧 英国 (United Kingdom) 06 R58",
+      "tag": "🇬🇧 英国 (United Kingdom) 01 R58",
       "server": "gb011.fjolskylduoryggisverndar.com",
       "server_port": 443,
       "password": "01a2471c-8430-7592-81d4-f7ae9bfa2a00",
@@ -109,8 +16,31 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 02",
+      "server": "45.61.138.145",
+      "server_port": 443,
+      "uuid": "afaa13a7-f578-4d29-9396-caf1cc7fe49b",
+      "tls": {
+        "enabled": true,
+        "server_name": "lond-1.turbo-tunnel.com",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "assets0949de8b9829"
+      }
+    },
+    {
       "type": "vmess",
-      "tag": "🇬🇧 英国 (United Kingdom) 07 R56",
+      "tag": "🇬🇧 英国 (United Kingdom) 03 R56",
       "server": "uk01a.anyco.vip",
       "server_port": 443,
       "uuid": "9242ddb3-4b5c-451e-890a-7d7294a28f8f",
@@ -130,7 +60,7 @@
     },
     {
       "type": "anytls",
-      "tag": "🇬🇧 英国 (United Kingdom) 08 R58",
+      "tag": "🇬🇧 英国 (United Kingdom) 04 R58",
       "server": "gb002.fjolskylduoryggisverndar.com",
       "server_port": 443,
       "password": "01a2471c-8430-7592-81d4-f7ae9bfa2a00",
@@ -145,28 +75,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇧 英国 (United Kingdom) 01",
+        "🇬🇧 英国 (United Kingdom) 01 R58",
         "🇬🇧 英国 (United Kingdom) 02",
-        "🇬🇧 英国 (United Kingdom) 03",
-        "🇬🇧 英国 (United Kingdom) 04",
-        "🇬🇧 英国 (United Kingdom) 05",
-        "🇬🇧 英国 (United Kingdom) 06 R58",
-        "🇬🇧 英国 (United Kingdom) 07 R56",
-        "🇬🇧 英国 (United Kingdom) 08 R58"
+        "🇬🇧 英国 (United Kingdom) 03 R56",
+        "🇬🇧 英国 (United Kingdom) 04 R58"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇧 英国 (United Kingdom) 01",
+        "🇬🇧 英国 (United Kingdom) 01 R58",
         "🇬🇧 英国 (United Kingdom) 02",
-        "🇬🇧 英国 (United Kingdom) 03",
-        "🇬🇧 英国 (United Kingdom) 04",
-        "🇬🇧 英国 (United Kingdom) 05",
-        "🇬🇧 英国 (United Kingdom) 06 R58",
-        "🇬🇧 英国 (United Kingdom) 07 R56",
-        "🇬🇧 英国 (United Kingdom) 08 R58"
+        "🇬🇧 英国 (United Kingdom) 03 R56",
+        "🇬🇧 英国 (United Kingdom) 04 R58"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
