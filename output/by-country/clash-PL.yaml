@@ -5,35 +5,35 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
-  server: 217.11.164.195
-  port: 443
+  server: 51.83.225.123
+  port: 8443
   udp: true
-  type: vless
-  uuid: 743aa979-b073-4884-a4fb-a67ad7683d25
-  tls: true
-  reality-opts:
-    public-key: rUieohAZhBAPoON4i4OIOZiJexdEZfQEIaq5uDc7nH0
-    short-id: fc88b09e96dd89ad
-  servername: 8cb1f8g.pl5.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: b5211231c2f7
+  type: vmess
+  uuid: cd4ffcc0-c1cc-4ffe-843d-202abc332dbe
+  alterId: 0
+  cipher: auto
 - name: 🇵🇱 波兰 (Poland) 02
-  server: 153.56.231.249
+  server: 51.83.225.123
+  port: 1080
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: tQEAA77-kx0ciqh-3lu_pIlD
+- name: 🇵🇱 波兰 (Poland) 03
+  server: 85d9e9g.pl17.hopnode.icu
   port: 443
   udp: true
   type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   tls: true
   reality-opts:
-    public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
-    short-id: 761e084bfa7e0c78
-  servername: b1fca7g.pl11.hopnode.icu
+    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
+    short-id: 5cbfeb6eeec6c9d0
+  servername: 85d9e9g.pl17.hopnode.icu
   client-fingerprint: chrome
   network: grpc
   grpc-opts:
-    grpc-service-name: 9de69a52a650
+    grpc-service-name: df97e0be0d84
 proxy-groups:
 - name: PROXIES
   type: select
@@ -41,6 +41,7 @@ proxy-groups:
   - AUTO
   - 🇵🇱 波兰 (Poland) 01
   - 🇵🇱 波兰 (Poland) 02
+  - 🇵🇱 波兰 (Poland) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -48,5 +49,6 @@ proxy-groups:
   proxies:
   - 🇵🇱 波兰 (Poland) 01
   - 🇵🇱 波兰 (Poland) 02
+  - 🇵🇱 波兰 (Poland) 03
 rules:
 - MATCH,PROXIES

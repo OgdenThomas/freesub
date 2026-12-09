@@ -4,15 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇧 英国 (United Kingdom) 01 R58
-  server: gb011.fjolskylduoryggisverndar.com
-  port: 443
-  udp: true
-  type: anytls
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  sni: gb011.fjolskylduoryggisverndar.com
-  skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 02
+- name: 🇬🇧 英国 (United Kingdom) 01
   server: 45.61.138.145
   port: 443
   udp: true
@@ -25,6 +17,21 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: assets0949de8b9829
+- name: 🇬🇧 英国 (United Kingdom) 02
+  server: de-fra-2.opentun.net
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
+  tls: true
+  reality-opts:
+    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
+    short-id: be7988e8
+  servername: www.bing.com
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: opentun-grpc
 - name: 🇬🇧 英国 (United Kingdom) 03 R56
   server: uk01a.anyco.vip
   port: 443
@@ -42,6 +49,14 @@ proxies:
     headers:
       Host: www.bing.com
 - name: 🇬🇧 英国 (United Kingdom) 04 R58
+  server: gb011.fjolskylduoryggisverndar.com
+  port: 443
+  udp: true
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  sni: gb011.fjolskylduoryggisverndar.com
+  skip-cert-verify: false
+- name: 🇬🇧 英国 (United Kingdom) 05 R58
   server: gb002.fjolskylduoryggisverndar.com
   port: 443
   udp: true
@@ -49,23 +64,35 @@ proxies:
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   sni: gb002.fjolskylduoryggisverndar.com
   skip-cert-verify: false
+- name: 🇬🇧 英国 (United Kingdom) 06
+  server: hy2.u-xo.ru
+  port: 25443
+  udp: true
+  type: hysteria2
+  password: BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA
+  sni: hy2.u-xo.ru
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇬🇧 英国 (United Kingdom) 01 R58
+  - 🇬🇧 英国 (United Kingdom) 01
   - 🇬🇧 英国 (United Kingdom) 02
   - 🇬🇧 英国 (United Kingdom) 03 R56
   - 🇬🇧 英国 (United Kingdom) 04 R58
+  - 🇬🇧 英国 (United Kingdom) 05 R58
+  - 🇬🇧 英国 (United Kingdom) 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇧 英国 (United Kingdom) 01 R58
+  - 🇬🇧 英国 (United Kingdom) 01
   - 🇬🇧 英国 (United Kingdom) 02
   - 🇬🇧 英国 (United Kingdom) 03 R56
   - 🇬🇧 英国 (United Kingdom) 04 R58
+  - 🇬🇧 英国 (United Kingdom) 05 R58
+  - 🇬🇧 英国 (United Kingdom) 06
 rules:
 - MATCH,PROXIES
