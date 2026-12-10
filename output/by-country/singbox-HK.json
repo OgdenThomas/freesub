@@ -4,39 +4,28 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01",
-      "server": "38.207.142.92",
-      "server_port": 3443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02",
-      "server": "64.90.20.188",
-      "server_port": 8388,
-      "method": "2022-blake3-aes-128-gcm",
-      "password": "WmpsNv9xvciLOghDncxbkA=="
-    },
-    {
-      "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 03",
-      "server": "0:0:0:0:0:ffff:8d0b:9561",
-      "server_port": 666,
-      "uuid": "rootface",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/tg@rootface",
-        "headers": {
-          "Host": "0:0:0:0:0:ffff:8d0b:9561"
+      "server": "hk01.nube.mirrorspeed.com",
+      "server_port": 443,
+      "uuid": "bc4f0c67-f53b-579f-b555-43fdcc192f00",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk01.nube.mirrorspeed.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI",
+          "short_id": "644b6810b537edec"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 04",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02",
       "server": "154.64.249.76",
       "server_port": 443,
       "uuid": "906814df-0fa2-4c20-b061-d5c1a2131bdb",
@@ -53,9 +42,7 @@
       "outbounds": [
         "auto",
         "🇭🇰 中国香港 (Hong Kong) 01",
-        "🇭🇰 中国香港 (Hong Kong) 02",
-        "🇭🇰 中国香港 (Hong Kong) 03",
-        "🇭🇰 中国香港 (Hong Kong) 04"
+        "🇭🇰 中国香港 (Hong Kong) 02"
       ]
     },
     {
@@ -63,9 +50,7 @@
       "tag": "auto",
       "outbounds": [
         "🇭🇰 中国香港 (Hong Kong) 01",
-        "🇭🇰 中国香港 (Hong Kong) 02",
-        "🇭🇰 中国香港 (Hong Kong) 03",
-        "🇭🇰 中国香港 (Hong Kong) 04"
+        "🇭🇰 中国香港 (Hong Kong) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

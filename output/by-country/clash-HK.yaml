@@ -5,33 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01
-  server: 38.207.142.92
-  port: 3443
+  server: hk01.nube.mirrorspeed.com
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  type: vless
+  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
+  tls: true
+  reality-opts:
+    public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
+    short-id: 644b6810b537edec
+  servername: hk01.nube.mirrorspeed.com
+  client-fingerprint: chrome
 - name: 🇭🇰 中国香港 (Hong Kong) 02
-  server: 64.90.20.188
-  port: 8388
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-128-gcm
-  password: WmpsNv9xvciLOghDncxbkA==
-- name: 🇭🇰 中国香港 (Hong Kong) 03
-  server: 0:0:0:0:0:ffff:8d0b:9561
-  port: 666
-  udp: true
-  type: vmess
-  uuid: rootface
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /tg@rootface
-    headers:
-      Host: 0:0:0:0:0:ffff:8d0b:9561
-- name: 🇭🇰 中国香港 (Hong Kong) 04
   server: 154.64.249.76
   port: 443
   udp: true
@@ -48,8 +33,6 @@ proxy-groups:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01
   - 🇭🇰 中国香港 (Hong Kong) 02
-  - 🇭🇰 中国香港 (Hong Kong) 03
-  - 🇭🇰 中国香港 (Hong Kong) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -57,7 +40,5 @@ proxy-groups:
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01
   - 🇭🇰 中国香港 (Hong Kong) 02
-  - 🇭🇰 中国香港 (Hong Kong) 03
-  - 🇭🇰 中国香港 (Hong Kong) 04
 rules:
 - MATCH,PROXIES

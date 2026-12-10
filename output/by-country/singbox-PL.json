@@ -4,25 +4,9 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇵🇱 波兰 (Poland) 01",
-      "server": "51.83.225.123",
-      "server_port": 8443,
-      "uuid": "cd4ffcc0-c1cc-4ffe-843d-202abc332dbe",
-      "security": "auto"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 02",
-      "server": "51.83.225.123",
-      "server_port": 1080,
-      "method": "aes-256-gcm",
-      "password": "tQEAA77-kx0ciqh-3lu_pIlD"
-    },
-    {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 03",
-      "server": "85d9e9g.pl17.hopnode.icu",
+      "tag": "🇵🇱 波兰 (Poland) 01",
+      "server": "195.206.235.114",
       "server_port": 443,
       "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
       "tls": {
@@ -44,13 +28,24 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇵🇱 波兰 (Poland) 02",
+      "server": "pl3.nihaoschool.space",
+      "server_port": 443,
+      "password": "0456b119-77f5-4262-9220-a4ce928de66a",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl3.nihaoschool.space",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇵🇱 波兰 (Poland) 01",
-        "🇵🇱 波兰 (Poland) 02",
-        "🇵🇱 波兰 (Poland) 03"
+        "🇵🇱 波兰 (Poland) 02"
       ]
     },
     {
@@ -58,8 +53,7 @@
       "tag": "auto",
       "outbounds": [
         "🇵🇱 波兰 (Poland) 01",
-        "🇵🇱 波兰 (Poland) 02",
-        "🇵🇱 波兰 (Poland) 03"
+        "🇵🇱 波兰 (Poland) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

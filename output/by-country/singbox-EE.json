@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 01",
-      "server": "104.16.7.70",
+      "server": "104.18.139.67",
       "server_port": 2095,
       "uuid": "ed809ef1-338d-4355-b9e8-2de0e522202f",
       "transport": {
@@ -16,18 +16,41 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 02",
+      "server": "84.75.64.201",
+      "server_port": 443,
+      "uuid": "0c68b325-5c39-4b0d-b528-cdab82fc767e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "6afe6ft.ee1.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU",
+          "short_id": "83ccdf1a74af46f1"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇪 爱沙尼亚 (Estonia) 01"
+        "🇪🇪 爱沙尼亚 (Estonia) 01",
+        "🇪🇪 爱沙尼亚 (Estonia) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇪 爱沙尼亚 (Estonia) 01"
+        "🇪🇪 爱沙尼亚 (Estonia) 01",
+        "🇪🇪 爱沙尼亚 (Estonia) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

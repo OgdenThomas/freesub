@@ -1,0 +1,33 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇩🇰 丹麦 (Denmark) 01
+  server: 9.205.153.93
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4001213f-540e-42b3-8b70-b812a6ae981f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg
+    short-id: 3e58f1cd0d95a553
+  servername: www.msftconnecttest.com
+  client-fingerprint: chrome
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇩🇰 丹麦 (Denmark) 01
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇩🇰 丹麦 (Denmark) 01
+rules:
+- MATCH,PROXIES

@@ -5,22 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
-  server: 51.83.225.123
-  port: 8443
-  udp: true
-  type: vmess
-  uuid: cd4ffcc0-c1cc-4ffe-843d-202abc332dbe
-  alterId: 0
-  cipher: auto
-- name: 🇵🇱 波兰 (Poland) 02
-  server: 51.83.225.123
-  port: 1080
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: tQEAA77-kx0ciqh-3lu_pIlD
-- name: 🇵🇱 波兰 (Poland) 03
-  server: 85d9e9g.pl17.hopnode.icu
+  server: 195.206.235.114
   port: 443
   udp: true
   type: vless
@@ -34,6 +19,14 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: df97e0be0d84
+- name: 🇵🇱 波兰 (Poland) 02
+  server: pl3.nihaoschool.space
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 0456b119-77f5-4262-9220-a4ce928de66a
+  sni: pl3.nihaoschool.space
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -41,7 +34,6 @@ proxy-groups:
   - AUTO
   - 🇵🇱 波兰 (Poland) 01
   - 🇵🇱 波兰 (Poland) 02
-  - 🇵🇱 波兰 (Poland) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -49,6 +41,5 @@ proxy-groups:
   proxies:
   - 🇵🇱 波兰 (Poland) 01
   - 🇵🇱 波兰 (Poland) 02
-  - 🇵🇱 波兰 (Poland) 03
 rules:
 - MATCH,PROXIES

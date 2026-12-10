@@ -5,6 +5,32 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇹 意大利 (Italy) 01
+  server: 172.213.240.54
+  port: 443
+  udp: true
+  type: vless
+  uuid: 385773c5-dcda-436f-a271-7226ec6da178
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: NQNGpXmYPxeXuLlEQhWppsXRqCiv1MT2M5ry7gmVSAE
+    short-id: 8d068b86dc62227f
+  servername: dl.google.com
+  client-fingerprint: chrome
+- name: 🇮🇹 意大利 (Italy) 02
+  server: 104.105.78.166
+  port: 63409
+  udp: true
+  type: vless
+  uuid: ace100cb-9a4b-4412-ae3c-92de6d3362ff
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+    short-id: 1f2519bb96e5589c
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇮🇹 意大利 (Italy) 03
   server: 82.118.16.187
   port: 443
   udp: true
@@ -23,11 +49,15 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇮🇹 意大利 (Italy) 01
+  - 🇮🇹 意大利 (Italy) 02
+  - 🇮🇹 意大利 (Italy) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇮🇹 意大利 (Italy) 01
+  - 🇮🇹 意大利 (Italy) 02
+  - 🇮🇹 意大利 (Italy) 03
 rules:
 - MATCH,PROXIES
