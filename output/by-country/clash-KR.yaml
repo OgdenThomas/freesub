@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇰 丹麦 (Denmark) 01
-  server: 9.205.153.93
+- name: 🇰🇷 韩国 (South Korea) 01 R62
+  server: 203.227.191.97
   port: 443
   udp: true
   type: vless
-  uuid: 4001213f-540e-42b3-8b70-b812a6ae981f
+  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg
-    short-id: 3e58f1cd0d95a553
-  servername: www.msftconnecttest.com
-  client-fingerprint: chrome
+    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
+    short-id: 48a23b8e56c6a285
+  servername: www.apple.com
+  client-fingerprint: safari
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇩🇰 丹麦 (Denmark) 01
+  - 🇰🇷 韩国 (South Korea) 01 R62
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇰 丹麦 (Denmark) 01
+  - 🇰🇷 韩国 (South Korea) 01 R62
 rules:
 - MATCH,PROXIES

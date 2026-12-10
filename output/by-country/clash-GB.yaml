@@ -5,48 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01
-  server: 172.67.68.132
-  port: 2083
-  udp: true
-  type: vless
-  uuid: f72a1c13-8f4d-41f8-b481-4b1f753b1f8f
-  tls: true
-  servername: CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev
-- name: 🇬🇧 英国 (United Kingdom) 02
-  server: 191.44.108.172
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
-  tls: true
-  reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  servername: www.bing.com
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: opentun-grpc
-- name: 🇬🇧 英国 (United Kingdom) 03
-  server: 45.61.138.145
+  server: 82.148.230.249
   port: 443
   udp: true
   type: vless
-  uuid: afaa13a7-f578-4d29-9396-caf1cc7fe49b
+  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+  flow: xtls-rprx-vision
   tls: true
-  servername: lond-1.turbo-tunnel.com
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: assets0949de8b9829
-- name: 🇬🇧 英国 (United Kingdom) 04
+  reality-opts:
+    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
+    short-id: ae003b493b7cb759
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇬🇧 英国 (United Kingdom) 02
   server: 82.148.230.250
   port: 443
   udp: true
@@ -58,13 +29,28 @@ proxies:
     public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
     short-id: 34d522eb873ccc55
   servername: www.apple.com
-  client-fingerprint: random
-- name: 🇬🇧 英国 (United Kingdom) 05
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 03
   server: de-fra-2.opentun.net
+  port: 8443
+  udp: true
+  type: vless
+  uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
+  tls: true
+  reality-opts:
+    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
+    short-id: be7988e8
+  servername: www.bing.com
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: opentun-grpc
+- name: 🇬🇧 英国 (United Kingdom) 04
+  server: 191.44.108.172
   port: 443
   udp: true
   type: vless
-  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
+  uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
@@ -72,14 +58,31 @@ proxies:
     short-id: be7988e8
   servername: www.bing.com
   client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 06
-  server: hy2.u-xo.ru
-  port: 25443
+- name: 🇬🇧 英国 (United Kingdom) 05
+  server: 109.248.59.57
+  port: 9444
   udp: true
-  type: hysteria2
-  password: BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA
-  sni: hy2.u-xo.ru
+  type: vless
+  uuid: 7ac9ebfc-2c32-4087-ab11-8728d2b004f9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: htINA4Zb6S3P27PI8IJDwIm9FvB9ooasZY7sKLFdmRY
+    short-id: 4d5a8177213c0979
+  servername: www.samsung.com
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 06 R56
+  server: d-au6.mixerobxod.site
+  port: 2053
+  udp: true
+  type: vless
+  uuid: b5bf9485-f066-448d-afb6-ad4a003573cd
+  tls: true
+  servername: d-au6.mixerobxod.site
   skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /e836aaccf195
 proxy-groups:
 - name: PROXIES
   type: select
@@ -90,7 +93,7 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 03
   - 🇬🇧 英国 (United Kingdom) 04
   - 🇬🇧 英国 (United Kingdom) 05
-  - 🇬🇧 英国 (United Kingdom) 06
+  - 🇬🇧 英国 (United Kingdom) 06 R56
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -101,6 +104,6 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 03
   - 🇬🇧 英国 (United Kingdom) 04
   - 🇬🇧 英国 (United Kingdom) 05
-  - 🇬🇧 英国 (United Kingdom) 06
+  - 🇬🇧 英国 (United Kingdom) 06 R56
 rules:
 - MATCH,PROXIES

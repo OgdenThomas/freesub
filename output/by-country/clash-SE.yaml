@@ -5,6 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 瑞典 (Sweden) 01
+  server: 153.56.228.241
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  tls: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
+- name: 🇸🇪 瑞典 (Sweden) 02
   server: 136.148.213.56
   port: 443
   udp: true
@@ -17,14 +29,6 @@ proxies:
     short-id: a712c20c9ae9fc24
   servername: e9cc2et.se-p1.hopnode.icu
   client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 02
-  server: 177.3.209.210
-  port: 443
-  udp: true
-  type: hysteria2
-  password: a297506d-7144-40dd-95a8-8f36294ca7ba
-  sni: se.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select

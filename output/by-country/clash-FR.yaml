@@ -5,7 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 R40
-  server: 162.19.82.57
+  server: fr3.starmy.store
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+    short-id: ee91aef543760cea
+  servername: fr3.starmy.store
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 02 R40
+  server: 46.105.222.153
   port: 1270
   udp: true
   type: vmess
@@ -15,7 +28,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 02 R40
+- name: 🇫🇷 法国 (France) 03 R40
   server: 46.105.222.155
   port: 1270
   udp: true
@@ -26,7 +39,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 03
+- name: 🇫🇷 法国 (France) 04 R40
+  server: 46.105.222.157
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 05
   server: 161.97.160.224
   port: 443
   udp: true
@@ -39,39 +63,6 @@ proxies:
     short-id: e6
   servername: passport.yandex.ru
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 04 R40
-  server: 46.105.222.153
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 05 R40
-  server: 46.105.222.156
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 06 R40
-  server: 91.134.35.72
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -79,10 +70,9 @@ proxy-groups:
   - AUTO
   - 🇫🇷 法国 (France) 01 R40
   - 🇫🇷 法国 (France) 02 R40
-  - 🇫🇷 法国 (France) 03
+  - 🇫🇷 法国 (France) 03 R40
   - 🇫🇷 法国 (France) 04 R40
-  - 🇫🇷 法国 (France) 05 R40
-  - 🇫🇷 法国 (France) 06 R40
+  - 🇫🇷 法国 (France) 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -90,9 +80,8 @@ proxy-groups:
   proxies:
   - 🇫🇷 法国 (France) 01 R40
   - 🇫🇷 法国 (France) 02 R40
-  - 🇫🇷 法国 (France) 03
+  - 🇫🇷 法国 (France) 03 R40
   - 🇫🇷 法国 (France) 04 R40
-  - 🇫🇷 法国 (France) 05 R40
-  - 🇫🇷 法国 (France) 06 R40
+  - 🇫🇷 法国 (France) 05
 rules:
 - MATCH,PROXIES

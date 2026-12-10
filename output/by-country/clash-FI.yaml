@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01
-  server: 144.31.150.19
-  port: 443
-  udp: true
-  type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
-    short-id: 56cf3d9448b626bf
-  servername: fi-outgress.cdn.msemse.ru
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 02
   server: 77.83.247.149
   port: 443
   udp: true
@@ -30,16 +17,21 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 03
-  server: ser4.plasmoon.ir
-  port: 2070
+- name: 🇫🇮 芬兰 (Finland) 02
+  server: 151.245.139.15
+  port: 2053
   udp: true
   type: vless
-  uuid: 3bbc8a66-da16-4118-8280-091a9477e7bc
+  uuid: b5bf9485-f066-448d-afb6-ad4a003573cd
   tls: true
-  servername: tun2.plasmoon.ir
+  servername: d-fi3.mixerobxod.site
   skip-cert-verify: false
   client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /e836aaccf195
+    headers:
+      Host: d-fi3.mixerobxod.site
 proxy-groups:
 - name: PROXIES
   type: select
@@ -47,7 +39,6 @@ proxy-groups:
   - AUTO
   - 🇫🇮 芬兰 (Finland) 01
   - 🇫🇮 芬兰 (Finland) 02
-  - 🇫🇮 芬兰 (Finland) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,6 +46,5 @@ proxy-groups:
   proxies:
   - 🇫🇮 芬兰 (Finland) 01
   - 🇫🇮 芬兰 (Finland) 02
-  - 🇫🇮 芬兰 (Finland) 03
 rules:
 - MATCH,PROXIES
