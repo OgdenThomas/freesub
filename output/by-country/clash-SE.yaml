@@ -1,0 +1,48 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇸🇪 瑞典 (Sweden) 01
+  server: 48.102.143.203
+  port: 8443
+  udp: true
+  type: vless
+  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1dA7Af_xJu6uwN93twu_q7HJTfzc83y2Q5hD3VCdnwk
+    short-id: a1b2c3d4e5f601
+  servername: www.oxaeprivett.online
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 02
+  server: 136.148.213.56
+  port: 443
+  udp: true
+  type: vless
+  uuid: aa6585db-b3fc-471b-9bff-3edbf7d24151
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
+    short-id: a712c20c9ae9fc24
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: chrome
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇸🇪 瑞典 (Sweden) 01
+  - 🇸🇪 瑞典 (Sweden) 02
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇸🇪 瑞典 (Sweden) 01
+  - 🇸🇪 瑞典 (Sweden) 02
+rules:
+- MATCH,PROXIES

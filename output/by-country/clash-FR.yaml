@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 R40
-  server: 162.19.82.57
+  server: 46.105.222.156
   port: 1270
   udp: true
   type: vmess
@@ -27,7 +27,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 03 R40
-  server: 46.105.222.153
+  server: 46.105.222.157
   port: 1270
   udp: true
   type: vmess
@@ -38,6 +38,39 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 04 R40
+  server: 162.19.82.57
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 05 R40
+  server: 46.105.222.153
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 06 R40
+  server: 79.137.99.183
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 07 R40
   server: 91.134.35.72
   port: 1270
   udp: true
@@ -48,6 +81,21 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 08
+  server: 18.66.102.79
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
+  tls: true
+  servername: d26jsyi4fnmfsf.cloudfront.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: d26jsyi4fnmfsf.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,6 +105,10 @@ proxy-groups:
   - 🇫🇷 法国 (France) 02 R40
   - 🇫🇷 法国 (France) 03 R40
   - 🇫🇷 法国 (France) 04 R40
+  - 🇫🇷 法国 (France) 05 R40
+  - 🇫🇷 法国 (France) 06 R40
+  - 🇫🇷 法国 (France) 07 R40
+  - 🇫🇷 法国 (France) 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -66,5 +118,9 @@ proxy-groups:
   - 🇫🇷 法国 (France) 02 R40
   - 🇫🇷 法国 (France) 03 R40
   - 🇫🇷 法国 (France) 04 R40
+  - 🇫🇷 法国 (France) 05 R40
+  - 🇫🇷 法国 (France) 06 R40
+  - 🇫🇷 法国 (France) 07 R40
+  - 🇫🇷 法国 (France) 08
 rules:
 - MATCH,PROXIES

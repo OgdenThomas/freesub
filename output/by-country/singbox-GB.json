@@ -12,18 +12,44 @@
       "password": "~4HT,}bC@heiRai"
     },
     {
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 02",
+      "server": "104.194.145.26",
+      "server_port": 35546,
+      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇬🇧 英国 (United Kingdom) 03",
+      "server": "83.147.19.242",
+      "server_port": 8448,
+      "uuid": "ec23abba-e6ae-395a-8986-2bd39a377a78",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/xray/vmess",
+        "headers": {
+          "Host": "google.com"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇧 英国 (United Kingdom) 01"
+        "🇬🇧 英国 (United Kingdom) 01",
+        "🇬🇧 英国 (United Kingdom) 02",
+        "🇬🇧 英国 (United Kingdom) 03"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇧 英国 (United Kingdom) 01"
+        "🇬🇧 英国 (United Kingdom) 01",
+        "🇬🇧 英国 (United Kingdom) 02",
+        "🇬🇧 英国 (United Kingdom) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

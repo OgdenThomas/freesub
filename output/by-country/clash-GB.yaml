@@ -11,17 +11,40 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: ~4HT,}bC@heiRai
+- name: 🇬🇧 英国 (United Kingdom) 02
+  server: 104.194.145.26
+  port: 35546
+  udp: true
+  type: vless
+  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+- name: 🇬🇧 英国 (United Kingdom) 03
+  server: 83.147.19.242
+  port: 8448
+  udp: true
+  type: vmess
+  uuid: ec23abba-e6ae-395a-8986-2bd39a377a78
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /xray/vmess
+    headers:
+      Host: google.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01
+  - 🇬🇧 英国 (United Kingdom) 02
+  - 🇬🇧 英国 (United Kingdom) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01
+  - 🇬🇧 英国 (United Kingdom) 02
+  - 🇬🇧 英国 (United Kingdom) 03
 rules:
 - MATCH,PROXIES

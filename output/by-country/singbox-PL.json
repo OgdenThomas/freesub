@@ -5,23 +5,25 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 01",
-      "server": "ee-nts.meltun.org",
-      "server_port": 2053,
-      "uuid": "d15522ca-4673-47a8-8b05-fdbb00cc2ab1",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇵🇱 波兰 (Poland) 01",
+      "server": "fenjournal.novacelestia.live",
+      "server_port": 443,
+      "uuid": "48289373-b721-437e-88bf-643d4ba37d5f",
       "tls": {
         "enabled": true,
-        "server_name": "ee-nts.meltun.org",
+        "server_name": "fenjournal.novacelestia.live",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "nLt7RwTvG21aZ04YygKD1cmE-wRTmS30EtDLmmqYvQk",
-          "short_id": ""
+          "fingerprint": "firefox"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "glush.pl.wifi.v1"
       }
     },
     {
@@ -29,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇪 爱沙尼亚 (Estonia) 01"
+        "🇵🇱 波兰 (Poland) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇪 爱沙尼亚 (Estonia) 01"
+        "🇵🇱 波兰 (Poland) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

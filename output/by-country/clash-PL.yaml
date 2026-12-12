@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇫🇮 芬兰 (Finland) 01
-  server: 45.15.165.61
+- name: 🇵🇱 波兰 (Poland) 01
+  server: fenjournal.novacelestia.live
   port: 443
   udp: true
   type: vless
-  uuid: fab71197-5598-4a76-bbae-2fa987aee399
-  flow: xtls-rprx-vision
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
   tls: true
-  reality-opts:
-    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
-    short-id: 2d68a3ea032368b8
-  servername: fi.nepulsed.org
+  servername: fenjournal.novacelestia.live
+  skip-cert-verify: false
   client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.pl.wifi.v1
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇫🇮 芬兰 (Finland) 01
+  - 🇵🇱 波兰 (Poland) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇮 芬兰 (Finland) 01
+  - 🇵🇱 波兰 (Poland) 01
 rules:
 - MATCH,PROXIES

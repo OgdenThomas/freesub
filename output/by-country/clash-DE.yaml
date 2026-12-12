@@ -5,6 +5,37 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01
+  server: 80.253.251.2
+  port: 1080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
+- name: 🇩🇪 德国 (Germany) 02
+  server: de9.hagrid-connected.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 27edfb48-0339-4158-a0d3-049878f1958c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: de9.hagrid-connected.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 03
+  server: 193.202.10.105
+  port: 18443
+  udp: true
+  type: vless
+  uuid: d3eae435-38f7-4f2b-98d3-8a7ea360515c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk
+    short-id: 3379a30a9aebb4b2
+  servername: germ57.snowdnvpno4.com
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 04
   server: 31.58.182.10
   port: 443
   udp: true
@@ -19,39 +50,41 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
-- name: 🇩🇪 德国 (Germany) 02
-  server: london1.herfeishoo20.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: varzesh3.com
-- name: 🇩🇪 德国 (Germany) 03
-  server: 151.241.173.79
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9be4a83d-3717-418d-a845-e49147cf7d63
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw
-    short-id: c0129ed0f372d951
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 04
-  server: 45.139.196.56
+- name: 🇩🇪 德国 (Germany) 05
+  server: 217.60.94.247
   port: 443
   udp: true
   type: hysteria2
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  sni: edge1.oneokser.com
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: dc1.evilnet.lat
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 05
+- name: 🇩🇪 德国 (Germany) 06
+  server: d2l5x8n8kpppv.cloudfront.net
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
+  tls: true
+  servername: d2l5x8n8kpppv.cloudfront.net
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇩🇪 德国 (Germany) 07
+  server: 46.4.48.43
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9c4e1a7b-3f2d-4b8e-9a1c-6d5e4f3a2b10
+  tls: true
+  servername: xray-vless.apps.opsily.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: xray-vless.apps.opsily.com
+- name: 🇩🇪 德国 (Germany) 08
   server: 46.62.152.237
   port: 8009
   udp: true
@@ -60,20 +93,8 @@ proxies:
   tls: true
   servername: hy.cksurge.ir
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 06 R56
-  server: 94.183.234.245
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
-    short-id: 7f1e29593aa94ad1
-  servername: www.bing.com
-  client-fingerprint: qq
-- name: 🇩🇪 德国 (Germany) 07
+  client-fingerprint: edge
+- name: 🇩🇪 德国 (Germany) 09
   server: 2.31.216.133
   port: 8080
   udp: true
@@ -83,13 +104,67 @@ proxies:
   tls: true
   servername: direct.tkteam-shop.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 08
-  server: 80.253.251.2
-  port: 1080
+- name: 🇩🇪 德国 (Germany) 10 R45
+  server: 45.132.178.173
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
+  type: vless
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: 3e8477a53e7269ba
+  servername: ger10.starmy.store
+  client-fingerprint: edge
+- name: 🇩🇪 德国 (Germany) 11
+  server: london1.herfeishoo20.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: london1.herfeishoo20.com
+- name: 🇩🇪 德国 (Germany) 12
+  server: copperleaf.gerqix.online
+  port: 443
+  udp: true
+  type: vless
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  tls: true
+  servername: copperleaf.gerqix.online
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.de4.v1
+- name: 🇩🇪 德国 (Germany) 13
+  server: cobblestone.merlano.monster
+  port: 443
+  udp: true
+  type: vless
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  tls: true
+  servername: cobblestone.merlano.monster
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.de5.v1
+- name: 🇩🇪 德国 (Germany) 14
+  server: cloud-de04.dynv6.net
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+  servername: tradingview.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -100,9 +175,15 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 03
   - 🇩🇪 德国 (Germany) 04
   - 🇩🇪 德国 (Germany) 05
-  - 🇩🇪 德国 (Germany) 06 R56
+  - 🇩🇪 德国 (Germany) 06
   - 🇩🇪 德国 (Germany) 07
   - 🇩🇪 德国 (Germany) 08
+  - 🇩🇪 德国 (Germany) 09
+  - 🇩🇪 德国 (Germany) 10 R45
+  - 🇩🇪 德国 (Germany) 11
+  - 🇩🇪 德国 (Germany) 12
+  - 🇩🇪 德国 (Germany) 13
+  - 🇩🇪 德国 (Germany) 14
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -113,8 +194,14 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 03
   - 🇩🇪 德国 (Germany) 04
   - 🇩🇪 德国 (Germany) 05
-  - 🇩🇪 德国 (Germany) 06 R56
+  - 🇩🇪 德国 (Germany) 06
   - 🇩🇪 德国 (Germany) 07
   - 🇩🇪 德国 (Germany) 08
+  - 🇩🇪 德国 (Germany) 09
+  - 🇩🇪 德国 (Germany) 10 R45
+  - 🇩🇪 德国 (Germany) 11
+  - 🇩🇪 德国 (Germany) 12
+  - 🇩🇪 德国 (Germany) 13
+  - 🇩🇪 德国 (Germany) 14
 rules:
 - MATCH,PROXIES
