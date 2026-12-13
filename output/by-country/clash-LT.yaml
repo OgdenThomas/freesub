@@ -4,30 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
-  server: 154.9.247.40
+- name: 🇱🇹 立陶宛 (Lithuania) 01
+  server: 45.15.179.54
   port: 443
   udp: true
   type: vless
-  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
-  flow: xtls-rprx-vision
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   tls: true
   reality-opts:
-    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
-    short-id: 67e88077ab331caa
-  servername: www.cloudflare.com
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  servername: bdc5a0t.lt4.h1clayd.click
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
+  - 🇱🇹 立陶宛 (Lithuania) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
+  - 🇱🇹 立陶宛 (Lithuania) 01
 rules:
 - MATCH,PROXIES

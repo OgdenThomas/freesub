@@ -5,11 +5,50 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
-  server: fenjournal.novacelestia.live
+  server: 80.47.13.96
   port: 443
   udp: true
   type: vless
-  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  uuid: 13e7cd2e-bffd-417e-a517-f843520ee675
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
+  servername: pl01.importmsk.org
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 02
+  server: 195.206.235.114
+  port: 443
+  udp: true
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
+    short-id: 5cbfeb6eeec6c9d0
+  servername: 85d9e9g.pl17.hopnode.icu
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: df97e0be0d84
+- name: 🇵🇱 波兰 (Poland) 03
+  server: 3642abt.pl4.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  tls: true
+  reality-opts:
+    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
+    short-id: 1fd40b10222db7e5
+  servername: 3642abt.pl4.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 04
+  server: 152.234.239.150
+  port: 443
+  udp: true
+  type: vless
+  uuid: 37f72dc8-0cac-4cab-a820-9c911d0011f7
   tls: true
   servername: fenjournal.novacelestia.live
   skip-cert-verify: false
@@ -23,11 +62,17 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇵🇱 波兰 (Poland) 01
+  - 🇵🇱 波兰 (Poland) 02
+  - 🇵🇱 波兰 (Poland) 03
+  - 🇵🇱 波兰 (Poland) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇵🇱 波兰 (Poland) 01
+  - 🇵🇱 波兰 (Poland) 02
+  - 🇵🇱 波兰 (Poland) 03
+  - 🇵🇱 波兰 (Poland) 04
 rules:
 - MATCH,PROXIES
