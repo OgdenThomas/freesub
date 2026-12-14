@@ -4,39 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 01 R62",
-      "server": "203.227.191.97",
+      "type": "shadowsocks",
+      "tag": "🇰🇷 韩国 (South Korea) 01",
+      "server": "3.38.108.70",
       "server_port": 443,
-      "uuid": "a816c16c-e49c-4504-b57c-8b984ba79c65",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w",
-          "short_id": "48a23b8e56c6a285"
-        }
-      }
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 (South Korea) 01 R62"
+        "🇰🇷 韩国 (South Korea) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 (South Korea) 01 R62"
+        "🇰🇷 韩国 (South Korea) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

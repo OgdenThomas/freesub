@@ -5,38 +5,47 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 01",
-      "server": "h59o62bt0uo.country-101.de-nfast.com",
+      "tag": "🇫🇮 芬兰 (Finland) 01 R47",
+      "server": "178.214.125.6",
       "server_port": 443,
-      "uuid": "f43e68bd-d1ac-4c06-9b6f-dd1fb881a061",
+      "uuid": "8e0f350a-d57a-4f59-945a-1ca52efda968",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "fi2.olonhotablegame.ru",
+        "server_name": "7k2mx9qvwp.mail.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "short_id": "50"
+          "public_key": "ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY",
+          "short_id": "6172ba9cffe9c22f"
         }
       }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 02",
+      "server": "65.109.182.74",
+      "server_port": 8585,
+      "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇮 芬兰 (Finland) 01"
+        "🇫🇮 芬兰 (Finland) 01 R47",
+        "🇫🇮 芬兰 (Finland) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 芬兰 (Finland) 01"
+        "🇫🇮 芬兰 (Finland) 01 R47",
+        "🇫🇮 芬兰 (Finland) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

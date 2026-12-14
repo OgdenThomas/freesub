@@ -4,30 +4,38 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇫🇮 芬兰 (Finland) 01
-  server: h59o62bt0uo.country-101.de-nfast.com
+- name: 🇫🇮 芬兰 (Finland) 01 R47
+  server: 178.214.125.6
   port: 443
   udp: true
   type: vless
-  uuid: f43e68bd-d1ac-4c06-9b6f-dd1fb881a061
+  uuid: 8e0f350a-d57a-4f59-945a-1ca52efda968
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: -tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw
-    short-id: '50'
-  servername: fi2.olonhotablegame.ru
-  client-fingerprint: qq
+    public-key: ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY
+    short-id: 6172ba9cffe9c22f
+  servername: 7k2mx9qvwp.mail.ru
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 02
+  server: 65.109.182.74
+  port: 8585
+  udp: true
+  type: vless
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇫🇮 芬兰 (Finland) 01
+  - 🇫🇮 芬兰 (Finland) 01 R47
+  - 🇫🇮 芬兰 (Finland) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇮 芬兰 (Finland) 01
+  - 🇫🇮 芬兰 (Finland) 01 R47
+  - 🇫🇮 芬兰 (Finland) 02
 rules:
 - MATCH,PROXIES

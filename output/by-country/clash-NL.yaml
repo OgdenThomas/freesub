@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01
-  server: 109.66.98.222
+  server: 84.75.64.117
   port: 25360
   udp: true
   type: vless
@@ -31,18 +31,24 @@ proxies:
   servername: 0bc585t.nl14.hopnode.icu
   client-fingerprint: firefox
 - name: 🇳🇱 荷兰 (Netherlands) 03
-  server: 79.182.72.116
+  server: 45.137.203.227
   port: 443
   udp: true
   type: vless
-  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
+  uuid: 2044bc08-2138-4e3f-bf7e-a26dbc818a6a
+  flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
-    short-id: fa70d1e471ada5da
-  servername: 4cbbbbt.nl28.hopnode.icu
-  client-fingerprint: firefox
+  servername: fajube.hagrid-connected.com
+  skip-cert-verify: false
 - name: 🇳🇱 荷兰 (Netherlands) 04
+  server: 48.102.32.245
+  port: 9443
+  udp: true
+  type: trojan
+  password: PogNeek8Yh2tkoL-SPqroS86LVUMRXj3
+  sni: patch.8ipgames.net
+  skip-cert-verify: false
+- name: 🇳🇱 荷兰 (Netherlands) 05
   server: 72.56.8.47
   port: 443
   udp: true
@@ -51,54 +57,12 @@ proxies:
   tls: true
   servername: frame47.northcreek.top
   skip-cert-verify: false
-  client-fingerprint: android
+  client-fingerprint: qq
   network: ws
   ws-opts:
     path: /api/frame/f47-nl
     headers:
       Host: frame47.northcreek.top
-- name: 🇳🇱 荷兰 (Netherlands) 05
-  server: 31.77.131.6
-  port: 443
-  udp: true
-  type: vless
-  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
-  tls: true
-  servername: nl6.mmgse.dynv6.net
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /e7b3f2a1
-    headers:
-      Host: nl6.mmgse.dynv6.net
-- name: 🇳🇱 荷兰 (Netherlands) 06
-  server: 79.182.72.1
-  port: 443
-  udp: true
-  type: vless
-  uuid: 63752397-93b6-4508-960e-d02af372e220
-  tls: true
-  reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: e8295d03424ff37a
-  servername: 4d4f0et.ee5.safetunn.shop
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 07
-  server: 13.141.37.243
-  port: 443
-  udp: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
-    short-id: d3bd772514c87d28
-  servername: 717252g.nl8.h1clayd.click
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 204adda7e3da
 proxy-groups:
 - name: PROXIES
   type: select
@@ -109,8 +73,6 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 03
   - 🇳🇱 荷兰 (Netherlands) 04
   - 🇳🇱 荷兰 (Netherlands) 05
-  - 🇳🇱 荷兰 (Netherlands) 06
-  - 🇳🇱 荷兰 (Netherlands) 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -121,7 +83,5 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 03
   - 🇳🇱 荷兰 (Netherlands) 04
   - 🇳🇱 荷兰 (Netherlands) 05
-  - 🇳🇱 荷兰 (Netherlands) 06
-  - 🇳🇱 荷兰 (Netherlands) 07
 rules:
 - MATCH,PROXIES

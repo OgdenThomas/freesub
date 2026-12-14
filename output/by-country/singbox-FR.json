@@ -4,17 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 01 R40",
-      "server": "46.105.222.156",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "type": "shadowsocks",
+      "tag": "🇫🇷 法国 (France) 01",
+      "server": "45.143.5.227",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "1YyhdtUa4ljmhmEr"
     },
     {
       "type": "vmess",
@@ -32,7 +27,7 @@
     {
       "type": "vmess",
       "tag": "🇫🇷 法国 (France) 03 R40",
-      "server": "46.105.222.155",
+      "server": "46.105.222.153",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -45,7 +40,7 @@
     {
       "type": "vmess",
       "tag": "🇫🇷 法国 (France) 04 R40",
-      "server": "162.19.82.57",
+      "server": "46.105.222.156",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -58,7 +53,7 @@
     {
       "type": "vmess",
       "tag": "🇫🇷 法国 (France) 05 R40",
-      "server": "46.105.222.153",
+      "server": "46.105.222.157",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -84,7 +79,7 @@
     {
       "type": "vmess",
       "tag": "🇫🇷 法国 (France) 07 R40",
-      "server": "46.105.222.157",
+      "server": "46.105.222.155",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -95,15 +90,29 @@
       }
     },
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇫🇷 法国 (France) 08",
-      "server": "82.24.142.18",
+      "server": "3.173.129.196",
       "server_port": 443,
-      "password": "0debbafb-d40b-43ec-81e8-1d2566d714c1",
+      "uuid": "ebc5571a-201c-4598-a126-484dc4e8a351",
       "tls": {
         "enabled": true,
-        "server_name": "fr3.umarketvpn.pro",
-        "insecure": false
+        "server_name": "d14jyezfrcyf60.cloudfront.net",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "d14jyezfrcyf60.cloudfront.net"
+        }
       }
     },
     {
@@ -111,7 +120,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇷 法国 (France) 01 R40",
+        "🇫🇷 法国 (France) 01",
         "🇫🇷 法国 (France) 02 R40",
         "🇫🇷 法国 (France) 03 R40",
         "🇫🇷 法国 (France) 04 R40",
@@ -125,7 +134,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇷 法国 (France) 01 R40",
+        "🇫🇷 法国 (France) 01",
         "🇫🇷 法国 (France) 02 R40",
         "🇫🇷 法国 (France) 03 R40",
         "🇫🇷 法国 (France) 04 R40",
