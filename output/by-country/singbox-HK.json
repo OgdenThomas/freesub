@@ -4,22 +4,49 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 01",
-      "server": "154.36.144.92",
-      "server_port": 29935,
-      "uuid": "6f68a935-9741-4c8a-a776-7552b5c44382"
-    },
-    {
-      "type": "trojan",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 R41",
-      "server": "185.14.47.138",
-      "server_port": 443,
-      "password": "UX82473651",
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 01 R63",
+      "server": "151.247.44.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "peaceful-lamprey.otter826.click",
+        "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 R63",
+      "server": "151.247.44.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03",
+      "server": "210.0.244.253",
+      "server_port": 443,
+      "uuid": "29bd7fe5-59dd-4f34-becf-36b2f8527c52",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE",
+          "short_id": "ca82ffe0b09674f2"
+        }
       }
     },
     {
@@ -27,16 +54,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇰 中国香港 (Hong Kong) 01",
-        "🇭🇰 中国香港 (Hong Kong) 02 R41"
+        "🇭🇰 中国香港 (Hong Kong) 01 R63",
+        "🇭🇰 中国香港 (Hong Kong) 02 R63",
+        "🇭🇰 中国香港 (Hong Kong) 03"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇰 中国香港 (Hong Kong) 01",
-        "🇭🇰 中国香港 (Hong Kong) 02 R41"
+        "🇭🇰 中国香港 (Hong Kong) 01 R63",
+        "🇭🇰 中国香港 (Hong Kong) 02 R63",
+        "🇭🇰 中国香港 (Hong Kong) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

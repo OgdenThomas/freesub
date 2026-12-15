@@ -4,33 +4,55 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01
-  server: 154.36.144.92
-  port: 29935
+- name: 🇭🇰 中国香港 (Hong Kong) 01 R63
+  server: 151.247.44.8
+  port: 1270
   udp: true
-  type: vless
-  uuid: 6f68a935-9741-4c8a-a776-7552b5c44382
-- name: 🇭🇰 中国香港 (Hong Kong) 02 R41
-  server: 185.14.47.138
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 02 R63
+  server: 151.247.44.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 03
+  server: 210.0.244.253
   port: 443
   udp: true
-  type: trojan
-  password: UX82473651
-  sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: false
+  type: vless
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
+  tls: true
+  reality-opts:
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+    short-id: ca82ffe0b09674f2
+  servername: cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01
-  - 🇭🇰 中国香港 (Hong Kong) 02 R41
+  - 🇭🇰 中国香港 (Hong Kong) 01 R63
+  - 🇭🇰 中国香港 (Hong Kong) 02 R63
+  - 🇭🇰 中国香港 (Hong Kong) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01
-  - 🇭🇰 中国香港 (Hong Kong) 02 R41
+  - 🇭🇰 中国香港 (Hong Kong) 01 R63
+  - 🇭🇰 中国香港 (Hong Kong) 02 R63
+  - 🇭🇰 中国香港 (Hong Kong) 03
 rules:
 - MATCH,PROXIES

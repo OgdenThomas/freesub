@@ -5,83 +5,109 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01
-  server: 84.75.64.117
-  port: 25360
+  server: 82.38.31.79
+  port: 8080
   udp: true
-  type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k
-    short-id: 4a32765e4de4cfc9
-  servername: bd09cbr.nl10.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 02
-  server: 109.66.98.234
-  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 荷兰 (Netherlands) 02 R50
+  server: 95.155.131.114
+  port: 11371
   udp: true
-  type: vless
-  uuid: 80d28ffe-b740-43cf-afb5-ed81bc67ef44
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: KgB6-yQIke7GAT3ff88xCnaiTRko2D3OteXtHGka4Sc
-    short-id: 880a58547b9d2908
-  servername: 0bc585t.nl14.hopnode.icu
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇳🇱 荷兰 (Netherlands) 03
-  server: 45.137.203.227
+  server: 31.59.197.10
   port: 443
   udp: true
   type: vless
-  uuid: 2044bc08-2138-4e3f-bf7e-a26dbc818a6a
+  uuid: 5dc3e613-2c3d-4ddd-884c-1fe738719327
   flow: xtls-rprx-vision
   tls: true
-  servername: fajube.hagrid-connected.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
+    short-id: 4fa44664f6a566d3
+  servername: nld.milas.click
+  client-fingerprint: firefox
 - name: 🇳🇱 荷兰 (Netherlands) 04
-  server: 48.102.32.245
-  port: 9443
-  udp: true
-  type: trojan
-  password: PogNeek8Yh2tkoL-SPqroS86LVUMRXj3
-  sni: patch.8ipgames.net
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 05
-  server: 72.56.8.47
+  server: 155.94.135.176
   port: 443
   udp: true
   type: vless
-  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  uuid: 08c66d85-3958-48f7-9292-b09585e21774
+  flow: xtls-rprx-vision
   tls: true
-  servername: frame47.northcreek.top
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: ws
-  ws-opts:
-    path: /api/frame/f47-nl
-    headers:
-      Host: frame47.northcreek.top
+  reality-opts:
+    public-key: tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4
+    short-id: 99b8d353e73e0b27
+  servername: www.blokker.nl
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 05
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  udp: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 06
+  server: 109.66.98.189
+  port: 443
+  udp: true
+  type: vless
+  uuid: 737c406f-15f4-452d-9929-76aabe2ff69c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
+    short-id: 9efb5271d6c5a1c1
+  servername: 3f5607t.nl20.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 07
+  server: 212.2.39.52
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  tls: true
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇳🇱 荷兰 (Netherlands) 01
-  - 🇳🇱 荷兰 (Netherlands) 02
+  - 🇳🇱 荷兰 (Netherlands) 02 R50
   - 🇳🇱 荷兰 (Netherlands) 03
   - 🇳🇱 荷兰 (Netherlands) 04
   - 🇳🇱 荷兰 (Netherlands) 05
+  - 🇳🇱 荷兰 (Netherlands) 06
+  - 🇳🇱 荷兰 (Netherlands) 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇳🇱 荷兰 (Netherlands) 01
-  - 🇳🇱 荷兰 (Netherlands) 02
+  - 🇳🇱 荷兰 (Netherlands) 02 R50
   - 🇳🇱 荷兰 (Netherlands) 03
   - 🇳🇱 荷兰 (Netherlands) 04
   - 🇳🇱 荷兰 (Netherlands) 05
+  - 🇳🇱 荷兰 (Netherlands) 06
+  - 🇳🇱 荷兰 (Netherlands) 07
 rules:
 - MATCH,PROXIES

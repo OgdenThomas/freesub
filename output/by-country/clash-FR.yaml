@@ -5,24 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01
-  server: 45.143.5.227
-  port: 8388
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 1YyhdtUa4ljmhmEr
-- name: 🇫🇷 法国 (France) 02 R40
-  server: 79.137.99.183
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 03 R40
   server: 46.105.222.153
   port: 1270
   udp: true
@@ -33,7 +15,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 04 R40
+- name: 🇫🇷 法国 (France) 02
   server: 46.105.222.156
   port: 1270
   udp: true
@@ -44,8 +26,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 05 R40
-  server: 46.105.222.157
+- name: 🇫🇷 法国 (France) 03
+  server: 162.19.82.57
   port: 1270
   udp: true
   type: vmess
@@ -55,18 +37,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 06 R40
-  server: 91.134.35.72
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 07 R40
+- name: 🇫🇷 法国 (France) 04
   server: 46.105.222.155
   port: 1270
   udp: true
@@ -77,46 +48,36 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 08
-  server: 3.173.129.196
-  port: 443
+- name: 🇫🇷 法国 (France) 05
+  server: 79.137.99.183
+  port: 1270
   udp: true
-  type: vless
-  uuid: ebc5571a-201c-4598-a126-484dc4e8a351
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: d14jyezfrcyf60.cloudfront.net
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: d14jyezfrcyf60.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇫🇷 法国 (France) 01
-  - 🇫🇷 法国 (France) 02 R40
-  - 🇫🇷 法国 (France) 03 R40
-  - 🇫🇷 法国 (France) 04 R40
-  - 🇫🇷 法国 (France) 05 R40
-  - 🇫🇷 法国 (France) 06 R40
-  - 🇫🇷 法国 (France) 07 R40
-  - 🇫🇷 法国 (France) 08
+  - 🇫🇷 法国 (France) 02
+  - 🇫🇷 法国 (France) 03
+  - 🇫🇷 法国 (France) 04
+  - 🇫🇷 法国 (France) 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇫🇷 法国 (France) 01
-  - 🇫🇷 法国 (France) 02 R40
-  - 🇫🇷 法国 (France) 03 R40
-  - 🇫🇷 法国 (France) 04 R40
-  - 🇫🇷 法国 (France) 05 R40
-  - 🇫🇷 法国 (France) 06 R40
-  - 🇫🇷 法国 (France) 07 R40
-  - 🇫🇷 法国 (France) 08
+  - 🇫🇷 法国 (France) 02
+  - 🇫🇷 法国 (France) 03
+  - 🇫🇷 法国 (France) 04
+  - 🇫🇷 法国 (France) 05
 rules:
 - MATCH,PROXIES
