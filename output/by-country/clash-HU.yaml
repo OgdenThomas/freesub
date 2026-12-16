@@ -4,28 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇷 巴西 (Brazil) 01
-  server: pl-35.cdcult.ru
-  port: 443
+- name: 🇭🇺 匈牙利 (Hungary) 01 R63
+  server: 212.11.29.35
+  port: 1270
   udp: true
-  type: vless
-  uuid: 019c3410-5bef-4be8-997b-41a80ce2391e
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: pl-35.cdcult.ru
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇧🇷 巴西 (Brazil) 01
+  - 🇭🇺 匈牙利 (Hungary) 01 R63
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇷 巴西 (Brazil) 01
+  - 🇭🇺 匈牙利 (Hungary) 01 R63
 rules:
 - MATCH,PROXIES

@@ -4,7 +4,36 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇪 比利时 (Belgium) 01
+- name: 🇧🇪 比利时 (Belgium) 01 R63
+  server: 82.152.192.250
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 02 ⚠R
+  server: 82.152.192.183
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 03
+  server: 82.152.192.38
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 04
   server: 82.152.192.118
   port: 1270
   udp: true
@@ -15,18 +44,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 02
-  server: 82.152.192.110
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 03
+- name: 🇧🇪 比利时 (Belgium) 05
   server: 82.152.192.64
   port: 11371
   udp: true
@@ -37,7 +55,29 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 04
+- name: 🇧🇪 比利时 (Belgium) 06
+  server: 82.152.192.110
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 07
+  server: 82.152.192.233
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 08
   server: 82.152.192.21
   port: 11371
   udp: true
@@ -53,18 +93,26 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇧🇪 比利时 (Belgium) 01
-  - 🇧🇪 比利时 (Belgium) 02
+  - 🇧🇪 比利时 (Belgium) 01 R63
+  - 🇧🇪 比利时 (Belgium) 02 ⚠R
   - 🇧🇪 比利时 (Belgium) 03
   - 🇧🇪 比利时 (Belgium) 04
+  - 🇧🇪 比利时 (Belgium) 05
+  - 🇧🇪 比利时 (Belgium) 06
+  - 🇧🇪 比利时 (Belgium) 07
+  - 🇧🇪 比利时 (Belgium) 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇪 比利时 (Belgium) 01
-  - 🇧🇪 比利时 (Belgium) 02
+  - 🇧🇪 比利时 (Belgium) 01 R63
+  - 🇧🇪 比利时 (Belgium) 02 ⚠R
   - 🇧🇪 比利时 (Belgium) 03
   - 🇧🇪 比利时 (Belgium) 04
+  - 🇧🇪 比利时 (Belgium) 05
+  - 🇧🇪 比利时 (Belgium) 06
+  - 🇧🇪 比利时 (Belgium) 07
+  - 🇧🇪 比利时 (Belgium) 08
 rules:
 - MATCH,PROXIES
