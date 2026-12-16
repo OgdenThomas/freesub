@@ -1,0 +1,55 @@
+{
+  "log": {
+    "level": "warn"
+  },
+  "outbounds": [
+    {
+      "type": "vless",
+      "tag": "🇮🇷 IR 01",
+      "server": "Isiai-1-1-----1------1----1-1--2-3-2------2------2.kafsh-topakin.ir",
+      "server_port": 443,
+      "uuid": "a04e5114-689e-4666-a2e0-4ae2e494932e",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.techradar.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "9RpvfemALWZu1ezPXBZyqY9Waqv0lgRtXd0APFyUmn8",
+          "short_id": "aca3"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray"
+      }
+    },
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇮🇷 IR 01"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇮🇷 IR 01"
+      ],
+      "url": "https://www.gstatic.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

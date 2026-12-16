@@ -5,20 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01
-  server: 144.31.174.8
-  port: 2083
-  udp: true
-  type: vless
-  uuid: c1683f53-2f49-46a7-8ed5-7920ccafeec8
-  tls: true
-  servername: onecloudstream.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /vless-ws
-- name: 🇨🇿 捷克 (Czech) 02
-  server: 103.200.28.8
+  server: leviko-cz5462.shopingggg.ir
   port: 25812
   udp: true
   type: vless
@@ -32,12 +19,12 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 7acacc2cc9d3
-- name: 🇨🇿 捷克 (Czech) 03
+- name: 🇨🇿 捷克 (Czech) 02
   server: 187.52.45.179
   port: 34812
   udp: true
   type: vless
-  uuid: a449d403-11e5-4378-a215-b9b3c1c4e21d
+  uuid: abf51bb0-d189-457f-b081-efc15a10a45d
   tls: true
   reality-opts:
     public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
@@ -54,7 +41,6 @@ proxy-groups:
   - AUTO
   - 🇨🇿 捷克 (Czech) 01
   - 🇨🇿 捷克 (Czech) 02
-  - 🇨🇿 捷克 (Czech) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -62,6 +48,5 @@ proxy-groups:
   proxies:
   - 🇨🇿 捷克 (Czech) 01
   - 🇨🇿 捷克 (Czech) 02
-  - 🇨🇿 捷克 (Czech) 03
 rules:
 - MATCH,PROXIES

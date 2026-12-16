@@ -4,24 +4,77 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇧 英国 (United Kingdom) 01
-  server: 67.159.56.5
-  port: 8388
+- name: 🇬🇧 英国 (United Kingdom) 01 R63
+  server: 57.128.164.21
+  port: 80
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: ~4HT,}bC@heiRai
+  type: vmess
+  uuid: d94c0c3e-94cc-4177-ae6d-9a2ead84cd97
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /d3d3LmlyYW5ob3N0LmNvbQ==
+    headers:
+      Host: https.http.www.net.com.ramseyv2.ir.
+- name: 🇬🇧 英国 (United Kingdom) 02 R55
+  server: uk01a.anyco.vip
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: uk01a.anyco.vip
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ccLS/fsldse_192.m3u8
+    headers:
+      Host: www.bing.com
+- name: 🇬🇧 英国 (United Kingdom) 03
+  server: lnd.onlysima.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7fea49de-12e9-4a44-adf9-a3ada7ad0cfb
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: b37GrLGzRXFdfchR788vCQHIe4bFPgH0TWgsRWXDUm4
+  servername: lnd.onlysima.com
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 04 R43
+  server: 08027.sdwan.digitaldashcloud.com
+  port: 5457
+  udp: true
+  type: vless
+  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 8Ct9wBZLha-ePZMWbSau9ViKgbwlCgEsbGMjNnoVDzw
+    short-id: 9da3779ceafd
+  servername: api.adidas.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇬🇧 英国 (United Kingdom) 01
+  - 🇬🇧 英国 (United Kingdom) 01 R63
+  - 🇬🇧 英国 (United Kingdom) 02 R55
+  - 🇬🇧 英国 (United Kingdom) 03
+  - 🇬🇧 英国 (United Kingdom) 04 R43
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇧 英国 (United Kingdom) 01
+  - 🇬🇧 英国 (United Kingdom) 01 R63
+  - 🇬🇧 英国 (United Kingdom) 02 R55
+  - 🇬🇧 英国 (United Kingdom) 03
+  - 🇬🇧 英国 (United Kingdom) 04 R43
 rules:
 - MATCH,PROXIES
