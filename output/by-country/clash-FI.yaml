@@ -10,34 +10,17 @@ proxies:
   udp: true
   type: vless
   uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-- name: 🇫🇮 芬兰 (Finland) 02
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
-  tls: true
-  servername: trx.tools
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /api/v2/partner-ddg/
-    headers:
-      Host: s677777.autokupol.ru
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇫🇮 芬兰 (Finland) 01
-  - 🇫🇮 芬兰 (Finland) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇫🇮 芬兰 (Finland) 01
-  - 🇫🇮 芬兰 (Finland) 02
 rules:
 - MATCH,PROXIES
