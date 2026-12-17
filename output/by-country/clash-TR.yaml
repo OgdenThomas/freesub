@@ -4,7 +4,15 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 R63
+- name: 🇹🇷 土耳其 (Turkey) 01
+  server: shieldheart.safezone.cv
+  port: 7070
+  udp: true
+  type: vmess
+  uuid: MojiVPN
+  alterId: 0
+  cipher: auto
+- name: 🇹🇷 土耳其 (Turkey) 02 R63
   server: 168.222.66.15
   port: 11371
   udp: true
@@ -20,12 +28,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 R63
+  - 🇹🇷 土耳其 (Turkey) 01
+  - 🇹🇷 土耳其 (Turkey) 02 R63
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 R63
+  - 🇹🇷 土耳其 (Turkey) 01
+  - 🇹🇷 土耳其 (Turkey) 02 R63
 rules:
 - MATCH,PROXIES

@@ -11,13 +11,17 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇰 中国香港 (Hong Kong) 02
-  server: 47.242.116.137
-  port: 10612
+- name: 🇭🇰 中国香港 (Hong Kong) 02 R63
+  server: 87.83.171.8
+  port: 1270
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 03 R63
   server: 151.247.44.7
   port: 52014
@@ -53,7 +57,15 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 06
+- name: 🇭🇰 中国香港 (Hong Kong) 06 R43
+  server: 185.14.47.138
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 07
   server: 210.0.244.253
   port: 443
   udp: true
@@ -71,21 +83,23 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 R63
-  - 🇭🇰 中国香港 (Hong Kong) 02
+  - 🇭🇰 中国香港 (Hong Kong) 02 R63
   - 🇭🇰 中国香港 (Hong Kong) 03 R63
   - 🇭🇰 中国香港 (Hong Kong) 04 R63
   - 🇭🇰 中国香港 (Hong Kong) 05 R63
-  - 🇭🇰 中国香港 (Hong Kong) 06
+  - 🇭🇰 中国香港 (Hong Kong) 06 R43
+  - 🇭🇰 中国香港 (Hong Kong) 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 R63
-  - 🇭🇰 中国香港 (Hong Kong) 02
+  - 🇭🇰 中国香港 (Hong Kong) 02 R63
   - 🇭🇰 中国香港 (Hong Kong) 03 R63
   - 🇭🇰 中国香港 (Hong Kong) 04 R63
   - 🇭🇰 中国香港 (Hong Kong) 05 R63
-  - 🇭🇰 中国香港 (Hong Kong) 06
+  - 🇭🇰 中国香港 (Hong Kong) 06 R43
+  - 🇭🇰 中国香港 (Hong Kong) 07
 rules:
 - MATCH,PROXIES

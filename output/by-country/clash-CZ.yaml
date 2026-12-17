@@ -4,32 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇿 捷克 (Czech) 01
-  server: leviko-cz5462.shopingggg.ir
-  port: 25812
+- name: 🇨🇿 捷克 (Czech) 01 R45
+  server: 95.182.80.144
+  port: 8443
   udp: true
   type: vless
-  uuid: 893fdb90-b1a1-4235-8f0d-56aac1cfde9e
+  uuid: 2db97b2a-8ce7-484c-99b2-51d96e563937
   tls: true
   reality-opts:
-    public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
-    short-id: 8643513c64b7f35e
-  servername: cz2.jetstoreapp.ru
+    public-key: yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI
+    short-id: 52c46bf7fdd3b5be
+  servername: www.speedtest.net
   client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 7acacc2cc9d3
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇿 捷克 (Czech) 01
+  - 🇨🇿 捷克 (Czech) 01 R45
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇿 捷克 (Czech) 01
+  - 🇨🇿 捷克 (Czech) 01 R45
 rules:
 - MATCH,PROXIES
