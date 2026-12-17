@@ -1,0 +1,33 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇺🇸 美国 (United States) 01 (家宽)
+  server: 66.132.239.9
+  port: 1443
+  udp: true
+  type: vless
+  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4
+    short-id: c0056ef5
+  servername: v1-dy.ixigua.com
+  client-fingerprint: firefox
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇺🇸 美国 (United States) 01 (家宽)
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇺🇸 美国 (United States) 01 (家宽)
+rules:
+- MATCH,PROXIES

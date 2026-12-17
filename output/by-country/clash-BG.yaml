@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇬 保加利亚 (Bulgaria) 01 R63
+  server: 82.22.99.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇬 保加利亚 (Bulgaria) 02 R63
   server: 82.22.99.6
   port: 11371
   udp: true
@@ -21,11 +28,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇧🇬 保加利亚 (Bulgaria) 01 R63
+  - 🇧🇬 保加利亚 (Bulgaria) 02 R63
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇧🇬 保加利亚 (Bulgaria) 01 R63
+  - 🇧🇬 保加利亚 (Bulgaria) 02 R63
 rules:
 - MATCH,PROXIES
