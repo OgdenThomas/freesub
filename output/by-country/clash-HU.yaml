@@ -4,25 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇳 CN 01
-  server: guangzhou.ednovas.life
-  port: 22222
+- name: 🇭🇺 匈牙利 (Hungary) 01 R63
+  server: 212.11.29.35
+  port: 1270
   udp: true
   type: vmess
-  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇳 CN 01
+  - 🇭🇺 匈牙利 (Hungary) 01 R63
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇳 CN 01
+  - 🇭🇺 匈牙利 (Hungary) 01 R63
 rules:
 - MATCH,PROXIES

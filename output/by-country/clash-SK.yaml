@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇰 斯洛伐克 (Slovakia) 01 R63
-  server: 178.83.150.7
+- name: 🇸🇰 斯洛伐克 (Slovakia) 01
+  server: 178.83.150.16
   port: 52014
   udp: true
   type: vless
@@ -16,7 +16,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇸🇰 斯洛伐克 (Slovakia) 02 R63
   server: 178.83.150.6
   port: 11371
@@ -29,6 +29,19 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇸🇰 斯洛伐克 (Slovakia) 03 R63
+  server: 178.83.150.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇰 斯洛伐克 (Slovakia) 04 R63
   server: 178.83.150.8
   port: 1270
   udp: true
@@ -44,16 +57,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇸🇰 斯洛伐克 (Slovakia) 01 R63
+  - 🇸🇰 斯洛伐克 (Slovakia) 01
   - 🇸🇰 斯洛伐克 (Slovakia) 02 R63
   - 🇸🇰 斯洛伐克 (Slovakia) 03 R63
+  - 🇸🇰 斯洛伐克 (Slovakia) 04 R63
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇰 斯洛伐克 (Slovakia) 01 R63
+  - 🇸🇰 斯洛伐克 (Slovakia) 01
   - 🇸🇰 斯洛伐克 (Slovakia) 02 R63
   - 🇸🇰 斯洛伐克 (Slovakia) 03 R63
+  - 🇸🇰 斯洛伐克 (Slovakia) 04 R63
 rules:
 - MATCH,PROXIES
