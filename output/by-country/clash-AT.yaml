@@ -5,6 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇹 奥地利 (Austria) 01
+  server: 85.192.27.148
+  port: 4443
+  udp: true
+  type: vless
+  uuid: 8182a5f5-f32c-47de-ac38-010e8681d7cb
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE
+    short-id: 3f645109a2aeec5c
+  servername: api-maps.yandex.ru
+  client-fingerprint: chrome
+- name: 🇦🇹 奥地利 (Austria) 02
   server: 31.77.117.17
   port: 1270
   udp: true
@@ -21,11 +34,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇦🇹 奥地利 (Austria) 01
+  - 🇦🇹 奥地利 (Austria) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇦🇹 奥地利 (Austria) 01
+  - 🇦🇹 奥地利 (Austria) 02
 rules:
 - MATCH,PROXIES

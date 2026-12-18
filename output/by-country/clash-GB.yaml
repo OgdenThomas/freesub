@@ -11,7 +11,55 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: ~4HT,}bC@heiRai
-- name: 🇬🇧 英国 (United Kingdom) 02 ⚠R
+- name: 🇬🇧 英国 (United Kingdom) 02 R55
+  server: 87.82.61.115
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇬🇧 英国 (United Kingdom) 03
+  server: 87.85.245.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 04 R41
+  server: 87.82.61.125
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇬🇧 英国 (United Kingdom) 05 R50
+  server: 87.82.61.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇬🇧 英国 (United Kingdom) 06 ⚠R
   server: 87.82.61.69
   port: 11371
   udp: true
@@ -22,78 +70,36 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 03 R63
-  server: 57.128.164.21
-  port: 80
+- name: 🇬🇧 英国 (United Kingdom) 07 ⚠R
+  server: 172.99.190.64
+  port: 19999
   udp: true
-  type: vmess
-  uuid: d94c0c3e-94cc-4177-ae6d-9a2ead84cd97
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /d3d3LmlyYW5ob3N0LmNvbQ==
-    headers:
-      Host: https.http.www.net.com.ramseyv2.ir.
-- name: 🇬🇧 英国 (United Kingdom) 04 R55
-  server: uk01a.anyco.vip
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: uk01a.anyco.vip
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ccLS/fsldse_192.m3u8
-    headers:
-      Host: www.bing.com
-- name: 🇬🇧 英国 (United Kingdom) 05 R73
-  server: 38.114.120.212
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 06 R50
-  server: 87.82.61.24
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01
-  - 🇬🇧 英国 (United Kingdom) 02 ⚠R
-  - 🇬🇧 英国 (United Kingdom) 03 R63
-  - 🇬🇧 英国 (United Kingdom) 04 R55
-  - 🇬🇧 英国 (United Kingdom) 05 R73
-  - 🇬🇧 英国 (United Kingdom) 06 R50
+  - 🇬🇧 英国 (United Kingdom) 02 R55
+  - 🇬🇧 英国 (United Kingdom) 03
+  - 🇬🇧 英国 (United Kingdom) 04 R41
+  - 🇬🇧 英国 (United Kingdom) 05 R50
+  - 🇬🇧 英国 (United Kingdom) 06 ⚠R
+  - 🇬🇧 英国 (United Kingdom) 07 ⚠R
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01
-  - 🇬🇧 英国 (United Kingdom) 02 ⚠R
-  - 🇬🇧 英国 (United Kingdom) 03 R63
-  - 🇬🇧 英国 (United Kingdom) 04 R55
-  - 🇬🇧 英国 (United Kingdom) 05 R73
-  - 🇬🇧 英国 (United Kingdom) 06 R50
+  - 🇬🇧 英国 (United Kingdom) 02 R55
+  - 🇬🇧 英国 (United Kingdom) 03
+  - 🇬🇧 英国 (United Kingdom) 04 R41
+  - 🇬🇧 英国 (United Kingdom) 05 R50
+  - 🇬🇧 英国 (United Kingdom) 06 ⚠R
+  - 🇬🇧 英国 (United Kingdom) 07 ⚠R
 rules:
 - MATCH,PROXIES

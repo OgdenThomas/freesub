@@ -4,30 +4,39 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽)
-  server: 66.132.239.9
-  port: 1443
+- name: 🇻🇳 越南 (Vietnam) 01 (家宽)
+  server: 123.31.38.177
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 02 (家宽) R64
+  server: 87.82.61.106
+  port: 52014
   udp: true
   type: vless
-  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4
-    short-id: c0056ef5
-  servername: v1-dy.ixigua.com
-  client-fingerprint: firefox
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽)
+  - 🇻🇳 越南 (Vietnam) 01 (家宽)
+  - 🇬🇧 英国 (United Kingdom) 02 (家宽) R64
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽)
+  - 🇻🇳 越南 (Vietnam) 01 (家宽)
+  - 🇬🇧 英国 (United Kingdom) 02 (家宽) R64
 rules:
 - MATCH,PROXIES
