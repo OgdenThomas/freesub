@@ -17,34 +17,17 @@ proxies:
     short-id: a0965d38b04e
   servername: www.netlify.com
   client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 02
-  server: 185.86.145.118
-  port: 2053
-  udp: true
-  type: vless
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  tls: true
-  servername: smallyak.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/v2/events
-    headers:
-      Host: smallyak.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01
-  - 🇷🇺 俄罗斯 (Russia) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01
-  - 🇷🇺 俄罗斯 (Russia) 02
 rules:
 - MATCH,PROXIES

@@ -5,17 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇹 葡萄牙 (Portugal) 01 R63
-  server: 185.222.203.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇹 葡萄牙 (Portugal) 02 R63
   server: 185.222.203.6
   port: 11371
   udp: true
@@ -32,13 +21,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇵🇹 葡萄牙 (Portugal) 01 R63
-  - 🇵🇹 葡萄牙 (Portugal) 02 R63
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇵🇹 葡萄牙 (Portugal) 01 R63
-  - 🇵🇹 葡萄牙 (Portugal) 02 R63
 rules:
 - MATCH,PROXIES
