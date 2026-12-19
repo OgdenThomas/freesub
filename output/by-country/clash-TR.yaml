@@ -4,7 +4,14 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01
+- name: 🇹🇷 土耳其 (Turkey) 01 R63
+  server: 168.222.66.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇷 土耳其 (Turkey) 02
   server: 188.132.174.106
   port: 443
   udp: true
@@ -17,9 +24,20 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 02 R63
+- name: 🇹🇷 土耳其 (Turkey) 03 R63
   server: 168.222.66.15
   port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇷 土耳其 (Turkey) 04 R63
+  server: 168.222.66.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -33,14 +51,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01
-  - 🇹🇷 土耳其 (Turkey) 02 R63
+  - 🇹🇷 土耳其 (Turkey) 01 R63
+  - 🇹🇷 土耳其 (Turkey) 02
+  - 🇹🇷 土耳其 (Turkey) 03 R63
+  - 🇹🇷 土耳其 (Turkey) 04 R63
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01
-  - 🇹🇷 土耳其 (Turkey) 02 R63
+  - 🇹🇷 土耳其 (Turkey) 01 R63
+  - 🇹🇷 土耳其 (Turkey) 02
+  - 🇹🇷 土耳其 (Turkey) 03 R63
+  - 🇹🇷 土耳其 (Turkey) 04 R63
 rules:
 - MATCH,PROXIES

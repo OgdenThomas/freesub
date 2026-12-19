@@ -4,8 +4,16 @@
   },
   "outbounds": [
     {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 R63",
+      "server": "168.222.66.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 01",
+      "tag": "🇹🇷 土耳其 (Turkey) 02",
       "server": "188.132.174.106",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -26,9 +34,22 @@
     },
     {
       "type": "vmess",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 R63",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 R63",
       "server": "168.222.66.15",
       "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇷 土耳其 (Turkey) 04 R63",
+      "server": "168.222.66.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -42,16 +63,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 (Turkey) 01",
-        "🇹🇷 土耳其 (Turkey) 02 R63"
+        "🇹🇷 土耳其 (Turkey) 01 R63",
+        "🇹🇷 土耳其 (Turkey) 02",
+        "🇹🇷 土耳其 (Turkey) 03 R63",
+        "🇹🇷 土耳其 (Turkey) 04 R63"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01",
-        "🇹🇷 土耳其 (Turkey) 02 R63"
+        "🇹🇷 土耳其 (Turkey) 01 R63",
+        "🇹🇷 土耳其 (Turkey) 02",
+        "🇹🇷 土耳其 (Turkey) 03 R63",
+        "🇹🇷 土耳其 (Turkey) 04 R63"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

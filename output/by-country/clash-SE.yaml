@@ -18,21 +18,17 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 03
-  server: 82.24.154.159
-  port: 443
+- name: 🇸🇪 瑞典 (Sweden) 03 R63
+  server: 45.159.13.8
+  port: 1270
   udp: true
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: -9BjhPAeRI9jVCSDQ_R0ZL_TQMqwOymyiWe0mgyH-S4
-    short-id: f1ef7dc0c7792a28
-  servername: 62901fg.se1.tidalnest.shop
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 6017dcf0f4ca
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 04
   server: 48.102.166.185
   port: 443
@@ -50,7 +46,7 @@ proxy-groups:
   - AUTO
   - 🇸🇪 瑞典 (Sweden) 01 R63
   - 🇸🇪 瑞典 (Sweden) 02 R63
-  - 🇸🇪 瑞典 (Sweden) 03
+  - 🇸🇪 瑞典 (Sweden) 03 R63
   - 🇸🇪 瑞典 (Sweden) 04
 - name: AUTO
   type: url-test
@@ -59,7 +55,7 @@ proxy-groups:
   proxies:
   - 🇸🇪 瑞典 (Sweden) 01 R63
   - 🇸🇪 瑞典 (Sweden) 02 R63
-  - 🇸🇪 瑞典 (Sweden) 03
+  - 🇸🇪 瑞典 (Sweden) 03 R63
   - 🇸🇪 瑞典 (Sweden) 04
 rules:
 - MATCH,PROXIES

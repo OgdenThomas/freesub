@@ -18,6 +18,17 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇱 以色列 (Israel) 03 R63
+  server: 79.176.255.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -25,6 +36,7 @@ proxy-groups:
   - AUTO
   - 🇮🇱 以色列 (Israel) 01 R63
   - 🇮🇱 以色列 (Israel) 02 R63
+  - 🇮🇱 以色列 (Israel) 03 R63
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -32,5 +44,6 @@ proxy-groups:
   proxies:
   - 🇮🇱 以色列 (Israel) 01 R63
   - 🇮🇱 以色列 (Israel) 02 R63
+  - 🇮🇱 以色列 (Israel) 03 R63
 rules:
 - MATCH,PROXIES
